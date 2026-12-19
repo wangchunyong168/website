@@ -3,14 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="一个简单的静态网站示例">
-  <title>我的网站 - 首页</title>
+  <meta name="description" content="AI 前沿速递：每日自动汇总 GitHub 热门 AI 开源项目、Hacker News 热议和 arXiv 最新论文。">
+  <meta property="og:title" content="AI 前沿速递">
+  <meta property="og:description" content="GitHub 热门项目 · 行业热议 · 最新论文，自动更新。">
+  <meta property="og:type" content="website">
+  <title>AI 前沿速递 - 首页</title>
+  <link rel="alternate" type="application/rss+xml" title="AI 前沿速递" href="rss.xml">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="site-header">
     <nav class="nav container">
-      <a href="index.html" class="logo">My Site</a>
+      <a href="index.html" class="logo">AI 前沿速递</a>
       <ul class="nav-links">
         <li><a href="index.html" class="active">首页</a></li>
         <li><a href="about.html">关于</a></li>
@@ -21,34 +25,29 @@
   <main>
     <section class="hero">
       <div class="container">
-        <h1>欢迎来到我的网站</h1>
-        <p>这是一个简单、干净的静态页面模板，可以作为任何项目的起点。</p>
-        <a href="about.html" class="btn">了解更多</a>
+        <h1>追踪 AI 最前沿</h1>
+        <p>自动汇总 GitHub 热门开源项目、行业热议与最新论文。<span id="updated"></span></p>
+        <input id="search" class="search" type="search" placeholder="搜索项目、新闻、论文…" aria-label="搜索">
       </div>
     </section>
 
-    <section class="features container">
-      <div class="card">
-        <h2>⚡ 快速</h2>
-        <p>纯静态页面，无需后端，加载速度飞快。</p>
+    <section class="container feed">
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-tab="github" role="tab">🔥 GitHub 热门</button>
+        <button class="tab" data-tab="news" role="tab">💬 行业热议</button>
+        <button class="tab" data-tab="papers" role="tab">📄 最新论文</button>
       </div>
-      <div class="card">
-        <h2>📱 响应式</h2>
-        <p>自适应布局，在手机、平板和电脑上都有良好体验。</p>
-      </div>
-      <div class="card">
-        <h2>🛠 易扩展</h2>
-        <p>结构清晰，HTML / CSS / JS 分离，方便二次开发。</p>
-      </div>
+      <div id="list" class="list-grid" aria-live="polite"></div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; <span id="year"></span> My Site. All rights reserved.</p>
+      <p>数据来源：GitHub、Hacker News、arXiv · &copy; <span id="year"></span> AI 前沿速递</p>
     </div>
   </footer>
 
   <script src="js/main.js"></script>
+  <script src="js/feed.js"></script>
 </body>
 </html>

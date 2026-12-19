@@ -1,0 +1,119 @@
+[
+  {
+    "slug": "hn-50882876",
+    "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+    "url": "https://vurt.org/articles/leaving-canonical/",
+    "discussion": "https://news.ycombinator.com/item?id=50882876",
+    "points": 623,
+    "comments": 170,
+    "created": "2026-12-13T23:31:19Z"
+  },
+  {
+    "slug": "hn-50921788",
+    "title": "Allstate has been attacked almost continuously by AI tools",
+    "url": "https://www.allstate.com/serviceupdate",
+    "discussion": "https://news.ycombinator.com/item?id=50921788",
+    "points": 556,
+    "comments": 408,
+    "created": "2026-12-16T16:22:03Z"
+  },
+  {
+    "slug": "hn-50905666",
+    "title": "Go Contributions in the LLM Era",
+    "url": "https://go.dev/blog/llm-era",
+    "discussion": "https://news.ycombinator.com/item?id=50905666",
+    "points": 533,
+    "comments": 199,
+    "created": "2026-12-15T14:53:47Z"
+  },
+  {
+    "slug": "hn-50879862",
+    "title": "AI is writing the equivalent of the public internet every 15 days",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "discussion": "https://news.ycombinator.com/item?id=50879862",
+    "points": 452,
+    "comments": 297,
+    "created": "2026-12-13T19:06:06Z"
+  },
+  {
+    "slug": "hn-50893397",
+    "title": "Show HN: Grad – open-source post-training stack for developers",
+    "url": "https://github.com/gradiated/grad",
+    "discussion": "https://news.ycombinator.com/item?id=50893397",
+    "points": 231,
+    "comments": 29,
+    "created": "2026-12-14T17:25:06Z"
+  },
+  {
+    "slug": "hn-50913660",
+    "title": "Way faster lossless compression with LLMs",
+    "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+    "discussion": "https://news.ycombinator.com/item?id=50913660",
+    "points": 203,
+    "comments": 106,
+    "created": "2026-12-16T01:42:12Z"
+  },
+  {
+    "slug": "hn-50891904",
+    "title": "LLM Memory Calculator",
+    "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+    "discussion": "https://news.ycombinator.com/item?id=50891904",
+    "points": 162,
+    "comments": 30,
+    "created": "2026-12-14T16:01:18Z"
+  },
+  {
+    "slug": "hn-50906936",
+    "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "discussion": "https://news.ycombinator.com/item?id=50906936",
+    "points": 160,
+    "comments": 109,
+    "created": "2026-12-15T16:30:49Z"
+  },
+  {
+    "slug": "hn-50905886",
+    "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+    "url": "https://news.ycombinator.com/item?id=50905886",
+    "discussion": "https://news.ycombinator.com/item?id=50905886",
+    "points": 130,
+    "comments": 62,
+    "created": "2026-12-15T15:10:39Z"
+  },
+  {
+    "slug": "hn-50891739",
+    "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+    "url": "https://news.ycombinator.com/item?id=50891739",
+    "discussion": "https://news.ycombinator.com/item?id=50891739",
+    "points": 83,
+    "comments": 49,
+    "created": "2026-12-14T15:50:47Z"
+  },
+  {
+    "slug": "hn-50953555",
+    "title": "Ask HN: Intentional Typos on HN?",
+    "url": "https://news.ycombinator.com/item?id=50953555",
+    "discussion": "https://news.ycombinator.com/item?id=50953555",
+    "points": 81,
+    "comments": 164,
+    "created": "2026-12-18T16:31:04Z"
+  },
+  {
+    "slug": "hn-50936289",
+    "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+    "url": "https://openii.gs/",
+    "discussion": "https://news.ycombinator.com/item?id=50936289",
+    "points": 64,
+    "comments": 18,
+    "created": "2026-12-17T14:31:16Z"
+  },
+  {
+    "slug": "hn-50906326",
+    "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+    "url": "https://arxiv.org/abs/2612.19018",
+    "discussion": "https://news.ycombinator.com/item?id=50906326",
+    "points": 57,
+    "comments": 3,
+    "created": "2026-12-15T15:44:26Z"
+  }
+]

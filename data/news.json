@@ -72,6 +72,24 @@
     "created": "2026-12-15T16:30:49Z"
   },
   {
+    "slug": "hn-50967977",
+    "title": "Brilliant computer chip Diné weaving",
+    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+    "discussion": "https://news.ycombinator.com/item?id=50967977",
+    "points": 146,
+    "comments": 19,
+    "created": "2026-12-19T17:58:06Z"
+  },
+  {
+    "slug": "hn-50945868",
+    "title": "FLAME: Modified LAME MP3 encoder",
+    "url": "https://github.com/marcoarment/flame",
+    "discussion": "https://news.ycombinator.com/item?id=50945868",
+    "points": 145,
+    "comments": 55,
+    "created": "2026-12-18T01:47:45Z"
+  },
+  {
     "slug": "hn-50905886",
     "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
     "url": "https://news.ycombinator.com/item?id=50905886",
@@ -79,15 +97,6 @@
     "points": 131,
     "comments": 62,
     "created": "2026-12-15T15:10:39Z"
-  },
-  {
-    "slug": "hn-50967977",
-    "title": "Brilliant computer chip Diné weaving",
-    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-    "discussion": "https://news.ycombinator.com/item?id=50967977",
-    "points": 118,
-    "comments": 15,
-    "created": "2026-12-19T17:58:06Z"
   },
   {
     "slug": "hn-50953555",
@@ -99,15 +108,6 @@
     "created": "2026-12-18T16:31:04Z"
   },
   {
-    "slug": "hn-50945868",
-    "title": "FLAME: Modified LAME MP3 encoder",
-    "url": "https://github.com/marcoarment/flame",
-    "discussion": "https://news.ycombinator.com/item?id=50945868",
-    "points": 85,
-    "comments": 26,
-    "created": "2026-12-18T01:47:45Z"
-  },
-  {
     "slug": "hn-50891739",
     "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
     "url": "https://news.ycombinator.com/item?id=50891739",
@@ -115,6 +115,15 @@
     "points": 83,
     "comments": 49,
     "created": "2026-12-14T15:50:47Z"
+  },
+  {
+    "slug": "hn-50966500",
+    "title": "Linux in the Land of LLMs [video]",
+    "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+    "discussion": "https://news.ycombinator.com/item?id=50966500",
+    "points": 73,
+    "comments": 9,
+    "created": "2026-12-19T16:08:32Z"
   },
   {
     "slug": "hn-50936289",

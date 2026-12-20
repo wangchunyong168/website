@@ -54,6 +54,24 @@
     "created": "2026-12-16T01:42:12Z"
   },
   {
+    "slug": "hn-50945868",
+    "title": "FLAME: Modified LAME MP3 encoder",
+    "url": "https://github.com/marcoarment/flame",
+    "discussion": "https://news.ycombinator.com/item?id=50945868",
+    "points": 199,
+    "comments": 83,
+    "created": "2026-12-18T01:47:45Z"
+  },
+  {
+    "slug": "hn-50967977",
+    "title": "Brilliant computer chip Diné weaving",
+    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+    "discussion": "https://news.ycombinator.com/item?id=50967977",
+    "points": 168,
+    "comments": 19,
+    "created": "2026-12-19T17:58:06Z"
+  },
+  {
     "slug": "hn-50891904",
     "title": "LLM Memory Calculator",
     "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
@@ -72,30 +90,12 @@
     "created": "2026-12-15T16:30:49Z"
   },
   {
-    "slug": "hn-50967977",
-    "title": "Brilliant computer chip Diné weaving",
-    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-    "discussion": "https://news.ycombinator.com/item?id=50967977",
-    "points": 146,
-    "comments": 19,
-    "created": "2026-12-19T17:58:06Z"
-  },
-  {
-    "slug": "hn-50945868",
-    "title": "FLAME: Modified LAME MP3 encoder",
-    "url": "https://github.com/marcoarment/flame",
-    "discussion": "https://news.ycombinator.com/item?id=50945868",
-    "points": 145,
-    "comments": 55,
-    "created": "2026-12-18T01:47:45Z"
-  },
-  {
     "slug": "hn-50905886",
     "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
     "url": "https://news.ycombinator.com/item?id=50905886",
     "discussion": "https://news.ycombinator.com/item?id=50905886",
     "points": 131,
-    "comments": 62,
+    "comments": 63,
     "created": "2026-12-15T15:10:39Z"
   },
   {
@@ -113,7 +113,7 @@
     "url": "https://news.ycombinator.com/item?id=50891739",
     "discussion": "https://news.ycombinator.com/item?id=50891739",
     "points": 83,
-    "comments": 49,
+    "comments": 50,
     "created": "2026-12-14T15:50:47Z"
   },
   {
@@ -121,8 +121,8 @@
     "title": "Linux in the Land of LLMs [video]",
     "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
     "discussion": "https://news.ycombinator.com/item?id=50966500",
-    "points": 73,
-    "comments": 9,
+    "points": 81,
+    "comments": 11,
     "created": "2026-12-19T16:08:32Z"
   },
   {

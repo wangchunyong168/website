@@ -4,8 +4,8 @@
     "title": "Cloudflare blocks users who try to avoid being fingerprinted",
     "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
     "discussion": "https://news.ycombinator.com/item?id=50975635",
-    "points": 755,
-    "comments": 374,
+    "points": 778,
+    "comments": 400,
     "created": "2026-12-20T11:13:15Z"
   },
   {
@@ -27,22 +27,22 @@
     "created": "2026-12-15T14:53:47Z"
   },
   {
+    "slug": "hn-50989948",
+    "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+    "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+    "discussion": "https://news.ycombinator.com/item?id=50989948",
+    "points": 292,
+    "comments": 112,
+    "created": "2026-12-21T12:54:46Z"
+  },
+  {
     "slug": "hn-50945868",
     "title": "FLAME: Modified LAME MP3 encoder",
     "url": "https://github.com/marcoarment/flame",
     "discussion": "https://news.ycombinator.com/item?id=50945868",
-    "points": 249,
+    "points": 250,
     "comments": 120,
     "created": "2026-12-18T01:47:45Z"
-  },
-  {
-    "slug": "hn-50893397",
-    "title": "Show HN: Grad – open-source post-training stack for developers",
-    "url": "https://github.com/gradiated/grad",
-    "discussion": "https://news.ycombinator.com/item?id=50893397",
-    "points": 233,
-    "comments": 29,
-    "created": "2026-12-14T17:25:06Z"
   },
   {
     "slug": "hn-50913660",
@@ -58,18 +58,9 @@
     "title": "Brilliant computer chip Diné weaving",
     "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
     "discussion": "https://news.ycombinator.com/item?id=50967977",
-    "points": 188,
+    "points": 189,
     "comments": 21,
     "created": "2026-12-19T17:58:06Z"
-  },
-  {
-    "slug": "hn-50891904",
-    "title": "LLM Memory Calculator",
-    "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
-    "discussion": "https://news.ycombinator.com/item?id=50891904",
-    "points": 162,
-    "comments": 30,
-    "created": "2026-12-14T16:01:18Z"
   },
   {
     "slug": "hn-50906936",
@@ -94,9 +85,18 @@
     "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
     "url": "https://news.ycombinator.com/item?id=50983558",
     "discussion": "https://news.ycombinator.com/item?id=50983558",
-    "points": 108,
-    "comments": 38,
+    "points": 118,
+    "comments": 45,
     "created": "2026-12-21T00:30:04Z"
+  },
+  {
+    "slug": "hn-50996047",
+    "title": "Upload your agent logs to accelerate open-source LLM research",
+    "url": "https://commontraces.org/",
+    "discussion": "https://news.ycombinator.com/item?id=50996047",
+    "points": 112,
+    "comments": 19,
+    "created": "2026-12-21T19:52:37Z"
   },
   {
     "slug": "hn-50953555",
@@ -112,26 +112,17 @@
     "title": "Linux in the Land of LLMs [video]",
     "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
     "discussion": "https://news.ycombinator.com/item?id=50966500",
-    "points": 97,
+    "points": 98,
     "comments": 19,
     "created": "2026-12-19T16:08:32Z"
-  },
-  {
-    "slug": "hn-50891739",
-    "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-    "url": "https://news.ycombinator.com/item?id=50891739",
-    "discussion": "https://news.ycombinator.com/item?id=50891739",
-    "points": 83,
-    "comments": 51,
-    "created": "2026-12-14T15:50:47Z"
   },
   {
     "slug": "hn-50952125",
     "title": "Show HN: Which way should your coffee lid hole point?",
     "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
     "discussion": "https://news.ycombinator.com/item?id=50952125",
-    "points": 79,
-    "comments": 51,
+    "points": 83,
+    "comments": 58,
     "created": "2026-12-18T14:41:45Z"
   },
   {
@@ -142,15 +133,6 @@
     "points": 64,
     "comments": 18,
     "created": "2026-12-17T14:31:16Z"
-  },
-  {
-    "slug": "hn-50989948",
-    "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-    "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-    "discussion": "https://news.ycombinator.com/item?id=50989948",
-    "points": 63,
-    "comments": 16,
-    "created": "2026-12-21T12:54:46Z"
   },
   {
     "slug": "hn-50906326",

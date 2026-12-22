@@ -4,9 +4,18 @@
     "title": "Cloudflare blocks users who try to avoid being fingerprinted",
     "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
     "discussion": "https://news.ycombinator.com/item?id=50975635",
-    "points": 778,
-    "comments": 400,
+    "points": 783,
+    "comments": 405,
     "created": "2026-12-20T11:13:15Z"
+  },
+  {
+    "slug": "hn-50996047",
+    "title": "Upload your agent logs to accelerate open-source LLM research",
+    "url": "https://commontraces.org/",
+    "discussion": "https://news.ycombinator.com/item?id=50996047",
+    "points": 596,
+    "comments": 231,
+    "created": "2026-12-21T19:52:37Z"
   },
   {
     "slug": "hn-50921788",
@@ -31,8 +40,8 @@
     "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
     "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
     "discussion": "https://news.ycombinator.com/item?id=50989948",
-    "points": 292,
-    "comments": 112,
+    "points": 349,
+    "comments": 133,
     "created": "2026-12-21T12:54:46Z"
   },
   {
@@ -40,7 +49,7 @@
     "title": "FLAME: Modified LAME MP3 encoder",
     "url": "https://github.com/marcoarment/flame",
     "discussion": "https://news.ycombinator.com/item?id=50945868",
-    "points": 250,
+    "points": 251,
     "comments": 120,
     "created": "2026-12-18T01:47:45Z"
   },
@@ -85,18 +94,9 @@
     "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
     "url": "https://news.ycombinator.com/item?id=50983558",
     "discussion": "https://news.ycombinator.com/item?id=50983558",
-    "points": 118,
+    "points": 119,
     "comments": 45,
     "created": "2026-12-21T00:30:04Z"
-  },
-  {
-    "slug": "hn-50996047",
-    "title": "Upload your agent logs to accelerate open-source LLM research",
-    "url": "https://commontraces.org/",
-    "discussion": "https://news.ycombinator.com/item?id=50996047",
-    "points": 112,
-    "comments": 19,
-    "created": "2026-12-21T19:52:37Z"
   },
   {
     "slug": "hn-50953555",
@@ -112,7 +112,7 @@
     "title": "Linux in the Land of LLMs [video]",
     "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
     "discussion": "https://news.ycombinator.com/item?id=50966500",
-    "points": 98,
+    "points": 99,
     "comments": 19,
     "created": "2026-12-19T16:08:32Z"
   },
@@ -121,8 +121,8 @@
     "title": "Show HN: Which way should your coffee lid hole point?",
     "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
     "discussion": "https://news.ycombinator.com/item?id=50952125",
-    "points": 83,
-    "comments": 58,
+    "points": 84,
+    "comments": 59,
     "created": "2026-12-18T14:41:45Z"
   },
   {

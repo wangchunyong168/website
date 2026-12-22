@@ -1,21 +1,21 @@
 [
   {
-    "slug": "hn-50975635",
-    "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-    "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-    "discussion": "https://news.ycombinator.com/item?id=50975635",
-    "points": 783,
-    "comments": 405,
-    "created": "2026-12-20T11:13:15Z"
-  },
-  {
     "slug": "hn-50996047",
     "title": "Upload your agent logs to accelerate open-source LLM research",
     "url": "https://commontraces.org/",
     "discussion": "https://news.ycombinator.com/item?id=50996047",
-    "points": 596,
-    "comments": 231,
+    "points": 831,
+    "comments": 254,
     "created": "2026-12-21T19:52:37Z"
+  },
+  {
+    "slug": "hn-50975635",
+    "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+    "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+    "discussion": "https://news.ycombinator.com/item?id=50975635",
+    "points": 787,
+    "comments": 406,
+    "created": "2026-12-20T11:13:15Z"
   },
   {
     "slug": "hn-50921788",
@@ -40,8 +40,8 @@
     "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
     "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
     "discussion": "https://news.ycombinator.com/item?id=50989948",
-    "points": 349,
-    "comments": 133,
+    "points": 362,
+    "comments": 134,
     "created": "2026-12-21T12:54:46Z"
   },
   {
@@ -67,7 +67,7 @@
     "title": "Brilliant computer chip Diné weaving",
     "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
     "discussion": "https://news.ycombinator.com/item?id=50967977",
-    "points": 189,
+    "points": 190,
     "comments": 21,
     "created": "2026-12-19T17:58:06Z"
   },
@@ -94,7 +94,7 @@
     "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
     "url": "https://news.ycombinator.com/item?id=50983558",
     "discussion": "https://news.ycombinator.com/item?id=50983558",
-    "points": 119,
+    "points": 120,
     "comments": 45,
     "created": "2026-12-21T00:30:04Z"
   },

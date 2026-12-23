@@ -4,7 +4,7 @@
     "title": "Upload your agent logs to accelerate open-source LLM research",
     "url": "https://commontraces.org/",
     "discussion": "https://news.ycombinator.com/item?id=50996047",
-    "points": 928,
+    "points": 935,
     "comments": 267,
     "created": "2026-12-21T19:52:37Z"
   },
@@ -18,11 +18,29 @@
     "created": "2026-12-20T11:13:15Z"
   },
   {
+    "slug": "hn-50921788",
+    "title": "Allstate has been attacked almost continuously by AI tools",
+    "url": "https://www.allstate.com/serviceupdate",
+    "discussion": "https://news.ycombinator.com/item?id=50921788",
+    "points": 557,
+    "comments": 408,
+    "created": "2026-12-16T16:22:03Z"
+  },
+  {
+    "slug": "hn-51016411",
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "url": "https://news.ycombinator.com/item?id=51016411",
+    "discussion": "https://news.ycombinator.com/item?id=51016411",
+    "points": 503,
+    "comments": 54,
+    "created": "2026-12-23T00:28:03Z"
+  },
+  {
     "slug": "hn-50989948",
     "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
     "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
     "discussion": "https://news.ycombinator.com/item?id=50989948",
-    "points": 366,
+    "points": 367,
     "comments": 136,
     "created": "2026-12-21T12:54:46Z"
   },
@@ -31,8 +49,8 @@
     "title": "Anthropic is speedrunning the \"trust\" problem",
     "url": "https://news.ycombinator.com/item?id=51010557",
     "discussion": "https://news.ycombinator.com/item?id=51010557",
-    "points": 280,
-    "comments": 156,
+    "points": 324,
+    "comments": 169,
     "created": "2026-12-22T18:00:00Z"
   },
   {
@@ -45,31 +63,22 @@
     "created": "2026-12-18T01:47:45Z"
   },
   {
-    "slug": "hn-50913660",
-    "title": "Way faster lossless compression with LLMs",
-    "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-    "discussion": "https://news.ycombinator.com/item?id=50913660",
-    "points": 204,
-    "comments": 106,
-    "created": "2026-12-16T01:42:12Z"
+    "slug": "hn-51001011",
+    "title": "A map of almost 40k places in the US that have been renamed",
+    "url": "https://www.beautifulpublicdata.com/places-renamed/",
+    "discussion": "https://news.ycombinator.com/item?id=51001011",
+    "points": 128,
+    "comments": 144,
+    "created": "2026-12-22T02:39:45Z"
   },
   {
     "slug": "hn-50983558",
     "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
     "url": "https://news.ycombinator.com/item?id=50983558",
     "discussion": "https://news.ycombinator.com/item?id=50983558",
-    "points": 121,
+    "points": 122,
     "comments": 48,
     "created": "2026-12-21T00:30:04Z"
-  },
-  {
-    "slug": "hn-51001011",
-    "title": "A map of almost 40k places in the US that have been renamed",
-    "url": "https://www.beautifulpublicdata.com/places-renamed/",
-    "discussion": "https://news.ycombinator.com/item?id=51001011",
-    "points": 112,
-    "comments": 138,
-    "created": "2026-12-22T02:39:45Z"
   },
   {
     "slug": "hn-50953555",
@@ -94,9 +103,18 @@
     "title": "Show HN: Which way should your coffee lid hole point?",
     "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
     "discussion": "https://news.ycombinator.com/item?id=50952125",
-    "points": 85,
+    "points": 87,
     "comments": 60,
     "created": "2026-12-18T14:41:45Z"
+  },
+  {
+    "slug": "hn-51017485",
+    "title": "Ask HN: AI Labs, are there adults in the room?",
+    "url": "https://news.ycombinator.com/item?id=51017485",
+    "discussion": "https://news.ycombinator.com/item?id=51017485",
+    "points": 79,
+    "comments": 103,
+    "created": "2026-12-23T02:26:06Z"
   },
   {
     "slug": "hn-50936289",

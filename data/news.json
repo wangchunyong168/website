@@ -4,7 +4,7 @@
     "title": "Upload your agent logs to accelerate open-source LLM research",
     "url": "https://commontraces.org/",
     "discussion": "https://news.ycombinator.com/item?id=50996047",
-    "points": 935,
+    "points": 939,
     "comments": 267,
     "created": "2026-12-21T19:52:37Z"
   },
@@ -13,27 +13,27 @@
     "title": "Cloudflare blocks users who try to avoid being fingerprinted",
     "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
     "discussion": "https://news.ycombinator.com/item?id=50975635",
-    "points": 791,
-    "comments": 408,
+    "points": 793,
+    "comments": 412,
     "created": "2026-12-20T11:13:15Z"
-  },
-  {
-    "slug": "hn-50921788",
-    "title": "Allstate has been attacked almost continuously by AI tools",
-    "url": "https://www.allstate.com/serviceupdate",
-    "discussion": "https://news.ycombinator.com/item?id=50921788",
-    "points": 557,
-    "comments": 408,
-    "created": "2026-12-16T16:22:03Z"
   },
   {
     "slug": "hn-51016411",
     "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
     "url": "https://news.ycombinator.com/item?id=51016411",
     "discussion": "https://news.ycombinator.com/item?id=51016411",
-    "points": 503,
-    "comments": 54,
+    "points": 779,
+    "comments": 98,
     "created": "2026-12-23T00:28:03Z"
+  },
+  {
+    "slug": "hn-51020354",
+    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "url": "https://news.ycombinator.com/item?id=51020354",
+    "discussion": "https://news.ycombinator.com/item?id=51020354",
+    "points": 469,
+    "comments": 357,
+    "created": "2026-12-23T08:57:45Z"
   },
   {
     "slug": "hn-50989948",
@@ -41,7 +41,7 @@
     "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
     "discussion": "https://news.ycombinator.com/item?id=50989948",
     "points": 367,
-    "comments": 136,
+    "comments": 139,
     "created": "2026-12-21T12:54:46Z"
   },
   {
@@ -49,9 +49,18 @@
     "title": "Anthropic is speedrunning the \"trust\" problem",
     "url": "https://news.ycombinator.com/item?id=51010557",
     "discussion": "https://news.ycombinator.com/item?id=51010557",
-    "points": 324,
-    "comments": 169,
+    "points": 340,
+    "comments": 182,
     "created": "2026-12-22T18:00:00Z"
+  },
+  {
+    "slug": "hn-51023701",
+    "title": "GLM-5.4 Weights Released",
+    "url": "https://huggingface.co/zai-org/GLM-5.4",
+    "discussion": "https://news.ycombinator.com/item?id=51023701",
+    "points": 286,
+    "comments": 60,
+    "created": "2026-12-23T14:42:01Z"
   },
   {
     "slug": "hn-50945868",
@@ -63,12 +72,30 @@
     "created": "2026-12-18T01:47:45Z"
   },
   {
+    "slug": "hn-51022963",
+    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "url": "https://github.com/erfanzar/inferrex",
+    "discussion": "https://news.ycombinator.com/item?id=51022963",
+    "points": 235,
+    "comments": 58,
+    "created": "2026-12-23T13:43:24Z"
+  },
+  {
+    "slug": "hn-50967977",
+    "title": "Brilliant computer chip Diné weaving",
+    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+    "discussion": "https://news.ycombinator.com/item?id=50967977",
+    "points": 192,
+    "comments": 21,
+    "created": "2026-12-19T17:58:06Z"
+  },
+  {
     "slug": "hn-51001011",
     "title": "A map of almost 40k places in the US that have been renamed",
     "url": "https://www.beautifulpublicdata.com/places-renamed/",
     "discussion": "https://news.ycombinator.com/item?id=51001011",
-    "points": 128,
-    "comments": 144,
+    "points": 131,
+    "comments": 154,
     "created": "2026-12-22T02:39:45Z"
   },
   {
@@ -103,7 +130,7 @@
     "title": "Show HN: Which way should your coffee lid hole point?",
     "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
     "discussion": "https://news.ycombinator.com/item?id=50952125",
-    "points": 87,
+    "points": 88,
     "comments": 60,
     "created": "2026-12-18T14:41:45Z"
   },
@@ -112,8 +139,8 @@
     "title": "Ask HN: AI Labs, are there adults in the room?",
     "url": "https://news.ycombinator.com/item?id=51017485",
     "discussion": "https://news.ycombinator.com/item?id=51017485",
-    "points": 79,
-    "comments": 103,
+    "points": 85,
+    "comments": 119,
     "created": "2026-12-23T02:26:06Z"
   },
   {

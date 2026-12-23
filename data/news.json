@@ -4,8 +4,8 @@
     "title": "Upload your agent logs to accelerate open-source LLM research",
     "url": "https://commontraces.org/",
     "discussion": "https://news.ycombinator.com/item?id=50996047",
-    "points": 925,
-    "comments": 266,
+    "points": 928,
+    "comments": 267,
     "created": "2026-12-21T19:52:37Z"
   },
   {
@@ -13,7 +13,7 @@
     "title": "Cloudflare blocks users who try to avoid being fingerprinted",
     "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
     "discussion": "https://news.ycombinator.com/item?id=50975635",
-    "points": 790,
+    "points": 791,
     "comments": 408,
     "created": "2026-12-20T11:13:15Z"
   },
@@ -23,8 +23,26 @@
     "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
     "discussion": "https://news.ycombinator.com/item?id=50989948",
     "points": 366,
-    "comments": 135,
+    "comments": 136,
     "created": "2026-12-21T12:54:46Z"
+  },
+  {
+    "slug": "hn-51010557",
+    "title": "Anthropic is speedrunning the \"trust\" problem",
+    "url": "https://news.ycombinator.com/item?id=51010557",
+    "discussion": "https://news.ycombinator.com/item?id=51010557",
+    "points": 280,
+    "comments": 156,
+    "created": "2026-12-22T18:00:00Z"
+  },
+  {
+    "slug": "hn-50945868",
+    "title": "FLAME: Modified LAME MP3 encoder",
+    "url": "https://github.com/marcoarment/flame",
+    "discussion": "https://news.ycombinator.com/item?id=50945868",
+    "points": 251,
+    "comments": 121,
+    "created": "2026-12-18T01:47:45Z"
   },
   {
     "slug": "hn-50913660",
@@ -45,13 +63,13 @@
     "created": "2026-12-21T00:30:04Z"
   },
   {
-    "slug": "hn-51010557",
-    "title": "Anthropic is speedrunning the \"trust\" problem",
-    "url": "https://news.ycombinator.com/item?id=51010557",
-    "discussion": "https://news.ycombinator.com/item?id=51010557",
-    "points": 113,
-    "comments": 43,
-    "created": "2026-12-22T18:00:00Z"
+    "slug": "hn-51001011",
+    "title": "A map of almost 40k places in the US that have been renamed",
+    "url": "https://www.beautifulpublicdata.com/places-renamed/",
+    "discussion": "https://news.ycombinator.com/item?id=51001011",
+    "points": 112,
+    "comments": 138,
+    "created": "2026-12-22T02:39:45Z"
   },
   {
     "slug": "hn-50953555",
@@ -61,15 +79,6 @@
     "points": 101,
     "comments": 182,
     "created": "2026-12-18T16:31:04Z"
-  },
-  {
-    "slug": "hn-51001011",
-    "title": "A map of almost 40k places in the US that have been renamed",
-    "url": "https://www.beautifulpublicdata.com/places-renamed/",
-    "discussion": "https://news.ycombinator.com/item?id=51001011",
-    "points": 101,
-    "comments": 124,
-    "created": "2026-12-22T02:39:45Z"
   },
   {
     "slug": "hn-50966500",

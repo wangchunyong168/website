@@ -4,7 +4,7 @@
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-    "stars": 42144,
+    "stars": 42541,
     "language": "Python",
     "topics": [
       "ai-agent",
@@ -20,7 +20,7 @@
     "name": "wrong-nebula/sculta",
     "url": "https://github.com/wrong-nebula/sculta",
     "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-    "stars": 37162,
+    "stars": 37441,
     "language": "Rust",
     "topics": [
       "3d",
@@ -36,7 +36,7 @@
     "name": "alesha-pro/llm.asm",
     "url": "https://github.com/alesha-pro/llm.asm",
     "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-    "stars": 9458,
+    "stars": 9480,
     "language": "Assembly",
     "topics": [
       "assembly",
@@ -52,7 +52,7 @@
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
     "description": "Game-Anything: Play Games. Learn Anything",
-    "stars": 9223,
+    "stars": 9278,
     "language": "JavaScript",
     "topics": [
       "agentic-ai",
@@ -68,7 +68,7 @@
     "name": "51bodila/all-uncensored-ai",
     "url": "https://github.com/51bodila/all-uncensored-ai",
     "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-    "stars": 8565,
+    "stars": 8592,
     "language": "Python",
     "topics": [
       "abliterated",
@@ -84,7 +84,7 @@
     "name": "nexu-io/opengame",
     "url": "https://github.com/nexu-io/opengame",
     "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-    "stars": 7579,
+    "stars": 7622,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -96,11 +96,27 @@
     "created": "2026-11-25T10:35:45Z"
   },
   {
+    "slug": "gh-future-agi-omega",
+    "name": "future-agi/omega",
+    "url": "https://github.com/future-agi/omega",
+    "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "stars": 4481,
+    "language": "TypeScript",
+    "topics": [
+      "agent-framework",
+      "ai-agents",
+      "autonomous-agents",
+      "mcp",
+      "multi-agent"
+    ],
+    "created": "2026-12-10T07:24:56Z"
+  },
+  {
     "slug": "gh-bndrwe-bob",
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
     "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-    "stars": 3639,
+    "stars": 3792,
     "language": "Python",
     "topics": [
       "3d",
@@ -116,7 +132,7 @@
     "name": "codeWithNitish01/OpenUltron",
     "url": "https://github.com/codeWithNitish01/OpenUltron",
     "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
-    "stars": 3629,
+    "stars": 3769,
     "language": "Python",
     "topics": [
       "ai-agent",
@@ -128,27 +144,11 @@
     "created": "2026-11-28T06:10:41Z"
   },
   {
-    "slug": "gh-future-agi-omega",
-    "name": "future-agi/omega",
-    "url": "https://github.com/future-agi/omega",
-    "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-    "stars": 3221,
-    "language": "TypeScript",
-    "topics": [
-      "agent-framework",
-      "ai-agents",
-      "autonomous-agents",
-      "mcp",
-      "multi-agent"
-    ],
-    "created": "2026-12-10T07:24:56Z"
-  },
-  {
     "slug": "gh-stencil-hq-tern",
     "name": "stencil-hq/tern",
     "url": "https://github.com/stencil-hq/tern",
     "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
-    "stars": 3104,
+    "stars": 3168,
     "language": "Rust",
     "topics": [
       "ai-agents",
@@ -164,7 +164,7 @@
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
     "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-    "stars": 2637,
+    "stars": 2666,
     "language": "Rust",
     "topics": [
       "ai",
@@ -180,7 +180,7 @@
     "name": "nexu-io/opentv",
     "url": "https://github.com/nexu-io/opentv",
     "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
-    "stars": 2409,
+    "stars": 2447,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -196,7 +196,7 @@
     "name": "NVlabs/nanolize",
     "url": "https://github.com/NVlabs/nanolize",
     "description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
-    "stars": 2238,
+    "stars": 2418,
     "language": "Python",
     "topics": [
       "ai-agents",
@@ -212,7 +212,7 @@
     "name": "gogoymh/ontology-anything",
     "url": "https://github.com/gogoymh/ontology-anything",
     "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
-    "stars": 1853,
+    "stars": 1866,
     "language": "Rust",
     "topics": [
       "ai-agents",
@@ -228,7 +228,7 @@
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
     "description": "Open Factory Spec is an open, declarative specification for building software factories.",
-    "stars": 1821,
+    "stars": 1832,
     "language": null,
     "topics": [
       "agentic-ai",
@@ -244,7 +244,7 @@
     "name": "Sudhendra/pretrain-index",
     "url": "https://github.com/Sudhendra/pretrain-index",
     "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-    "stars": 1784,
+    "stars": 1794,
     "language": "TypeScript",
     "topics": [
       "ai-agents",
@@ -260,7 +260,7 @@
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
     "description": "Blender MCP, in Rust. 20x faster tool calls.",
-    "stars": 1728,
+    "stars": 1731,
     "language": "Rust",
     "topics": [
       "3d",
@@ -276,7 +276,7 @@
     "name": "Gradiated/grad",
     "url": "https://github.com/Gradiated/grad",
     "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
-    "stars": 1672,
+    "stars": 1679,
     "language": "Python",
     "topics": [
       "ai",
@@ -292,7 +292,7 @@
     "name": "yushu-ing/MacOverseas",
     "url": "https://github.com/yushu-ing/MacOverseas",
     "description": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
-    "stars": 1549,
+    "stars": 1679,
     "language": "Swift",
     "topics": [
       "appkit",
@@ -308,7 +308,7 @@
     "name": "rustyardorg/rustyard",
     "url": "https://github.com/rustyardorg/rustyard",
     "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-    "stars": 1430,
+    "stars": 1479,
     "language": "Rust",
     "topics": [
       "ai-agents",
@@ -324,7 +324,7 @@
     "name": "O2eg/prompt-and-agent-engineering",
     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
     "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
-    "stars": 1426,
+    "stars": 1443,
     "language": "Python",
     "topics": [
       "agent-skills",
@@ -340,7 +340,7 @@
     "name": "chen9965/shift",
     "url": "https://github.com/chen9965/shift",
     "description": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
-    "stars": 1414,
+    "stars": 1418,
     "language": "JavaScript",
     "topics": [
       "agent-harness",
@@ -356,7 +356,7 @@
     "name": "mirabase/mirabase",
     "url": "https://github.com/mirabase/mirabase",
     "description": "Give your agents precise context. Mirabase is an open-source context system for AI agents, the Agentic Dropbox: files in, context out. The Context Compiler turns versioned files, searchable knowledge and long-term memory into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
-    "stars": 1345,
+    "stars": 1408,
     "language": "TypeScript",
     "topics": [
       "agent-context",
@@ -368,27 +368,11 @@
     "created": "2026-12-07T09:34:39Z"
   },
   {
-    "slug": "gh-jjordan0c-owlr-ai",
-    "name": "JJordan0C/owlr-ai",
-    "url": "https://github.com/JJordan0C/owlr-ai",
-    "description": "Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt.",
-    "stars": 1256,
-    "language": "Rust",
-    "topics": [
-      "ai-agents",
-      "ai-coding",
-      "claude-code",
-      "codex",
-      "coding-agents"
-    ],
-    "created": "2026-12-07T18:09:18Z"
-  },
-  {
     "slug": "gh-sherwinvishesh-clara",
     "name": "sherwinvishesh/clara",
     "url": "https://github.com/sherwinvishesh/clara",
     "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-    "stars": 1237,
+    "stars": 1361,
     "language": "TypeScript",
     "topics": [
       "agile",
@@ -400,11 +384,27 @@
     "created": "2026-11-26T23:46:06Z"
   },
   {
+    "slug": "gh-jjordan0c-owlr-ai",
+    "name": "JJordan0C/owlr-ai",
+    "url": "https://github.com/JJordan0C/owlr-ai",
+    "description": "Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt.",
+    "stars": 1253,
+    "language": "Rust",
+    "topics": [
+      "ai-agents",
+      "ai-coding",
+      "claude-code",
+      "codex",
+      "coding-agents"
+    ],
+    "created": "2026-12-07T18:09:18Z"
+  },
+  {
     "slug": "gh-51bodila-awesome-chatgpt-trading",
     "name": "51bodila/awesome-chatgpt-trading",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
     "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
-    "stars": 1229,
+    "stars": 1231,
     "language": "Python",
     "topics": [
       "ai-trading",
@@ -420,7 +420,7 @@
     "name": "StanislavV01/pdfctx",
     "url": "https://github.com/StanislavV01/pdfctx",
     "description": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
-    "stars": 1218,
+    "stars": 1225,
     "language": "Python",
     "topics": [
       "agents",
@@ -432,11 +432,27 @@
     "created": "2026-11-27T01:20:32Z"
   },
   {
+    "slug": "gh-sfumato-ai-seppia",
+    "name": "sfumato-ai/seppia",
+    "url": "https://github.com/sfumato-ai/seppia",
+    "description": "Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B, Qwen3.6-35B-A3B, NemoChonk-Nano-95B-A7B, Muse-Glimmer-1.5-30B & Inkling-2-Mini — 718 tok/s live chat (906 tok/s code DFlash2, 787 tok/s Native MTP), 1M context + Vision on one 24 GiB GPU, zero Python",
+    "stars": 1113,
+    "language": "C++",
+    "topics": [
+      "blackwell",
+      "cplusplus",
+      "cuda",
+      "gguf",
+      "inference"
+    ],
+    "created": "2026-12-02T09:00:23Z"
+  },
+  {
     "slug": "gh-sherwinvishesh-intelligent-model-router",
     "name": "sherwinvishesh/Intelligent-Model-Router",
     "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
     "description": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.",
-    "stars": 1106,
+    "stars": 1102,
     "language": "Python",
     "topics": [
       "ai",
@@ -452,7 +468,7 @@
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
     "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
-    "stars": 1046,
+    "stars": 1065,
     "language": "Typst",
     "topics": [
       "ai",
@@ -462,21 +478,5 @@
       "llm"
     ],
     "created": "2026-12-04T04:57:01Z"
-  },
-  {
-    "slug": "gh-hg552-magpie-armor",
-    "name": "hg552/magpie-armor",
-    "url": "https://github.com/hg552/magpie-armor",
-    "description": "Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
-    "stars": 831,
-    "language": "JavaScript",
-    "topics": [
-      "ai-red-teaming",
-      "alignment-bypass",
-      "byok",
-      "guardrail-bypass",
-      "jailbreak"
-    ],
-    "created": "2026-12-10T08:32:12Z"
   }
 ]

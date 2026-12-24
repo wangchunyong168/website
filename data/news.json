@@ -4,9 +4,18 @@
     "title": "Upload your agent logs to accelerate open-source LLM research",
     "url": "https://commontraces.org/",
     "discussion": "https://news.ycombinator.com/item?id=50996047",
-    "points": 939,
+    "points": 941,
     "comments": 267,
     "created": "2026-12-21T19:52:37Z"
+  },
+  {
+    "slug": "hn-51016411",
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "url": "https://news.ycombinator.com/item?id=51016411",
+    "discussion": "https://news.ycombinator.com/item?id=51016411",
+    "points": 811,
+    "comments": 105,
+    "created": "2026-12-23T00:28:03Z"
   },
   {
     "slug": "hn-50975635",
@@ -14,25 +23,16 @@
     "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
     "discussion": "https://news.ycombinator.com/item?id=50975635",
     "points": 793,
-    "comments": 412,
+    "comments": 413,
     "created": "2026-12-20T11:13:15Z"
-  },
-  {
-    "slug": "hn-51016411",
-    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-    "url": "https://news.ycombinator.com/item?id=51016411",
-    "discussion": "https://news.ycombinator.com/item?id=51016411",
-    "points": 779,
-    "comments": 98,
-    "created": "2026-12-23T00:28:03Z"
   },
   {
     "slug": "hn-51020354",
     "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
     "url": "https://news.ycombinator.com/item?id=51020354",
     "discussion": "https://news.ycombinator.com/item?id=51020354",
-    "points": 469,
-    "comments": 357,
+    "points": 512,
+    "comments": 418,
     "created": "2026-12-23T08:57:45Z"
   },
   {
@@ -49,8 +49,8 @@
     "title": "Anthropic is speedrunning the \"trust\" problem",
     "url": "https://news.ycombinator.com/item?id=51010557",
     "discussion": "https://news.ycombinator.com/item?id=51010557",
-    "points": 340,
-    "comments": 182,
+    "points": 347,
+    "comments": 184,
     "created": "2026-12-22T18:00:00Z"
   },
   {
@@ -58,9 +58,18 @@
     "title": "GLM-5.4 Weights Released",
     "url": "https://huggingface.co/zai-org/GLM-5.4",
     "discussion": "https://news.ycombinator.com/item?id=51023701",
-    "points": 286,
-    "comments": 60,
+    "points": 331,
+    "comments": 64,
     "created": "2026-12-23T14:42:01Z"
+  },
+  {
+    "slug": "hn-51022963",
+    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "url": "https://github.com/erfanzar/inferrex",
+    "discussion": "https://news.ycombinator.com/item?id=51022963",
+    "points": 295,
+    "comments": 89,
+    "created": "2026-12-23T13:43:24Z"
   },
   {
     "slug": "hn-50945868",
@@ -72,15 +81,6 @@
     "created": "2026-12-18T01:47:45Z"
   },
   {
-    "slug": "hn-51022963",
-    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-    "url": "https://github.com/erfanzar/inferrex",
-    "discussion": "https://news.ycombinator.com/item?id=51022963",
-    "points": 235,
-    "comments": 58,
-    "created": "2026-12-23T13:43:24Z"
-  },
-  {
     "slug": "hn-50967977",
     "title": "Brilliant computer chip Diné weaving",
     "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
@@ -90,12 +90,21 @@
     "created": "2026-12-19T17:58:06Z"
   },
   {
+    "slug": "hn-51028704",
+    "title": "Ask HN: Books where one page holds what took you years to learn?",
+    "url": "https://news.ycombinator.com/item?id=51028704",
+    "discussion": "https://news.ycombinator.com/item?id=51028704",
+    "points": 163,
+    "comments": 169,
+    "created": "2026-12-23T20:49:18Z"
+  },
+  {
     "slug": "hn-51001011",
     "title": "A map of almost 40k places in the US that have been renamed",
     "url": "https://www.beautifulpublicdata.com/places-renamed/",
     "discussion": "https://news.ycombinator.com/item?id=51001011",
-    "points": 131,
-    "comments": 154,
+    "points": 133,
+    "comments": 157,
     "created": "2026-12-22T02:39:45Z"
   },
   {
@@ -140,8 +149,17 @@
     "url": "https://news.ycombinator.com/item?id=51017485",
     "discussion": "https://news.ycombinator.com/item?id=51017485",
     "points": 85,
-    "comments": 119,
+    "comments": 126,
     "created": "2026-12-23T02:26:06Z"
+  },
+  {
+    "slug": "hn-51003493",
+    "title": "A vet who bought a field near Mantua and turned it into a haven for waterbirds",
+    "url": "https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/",
+    "discussion": "https://news.ycombinator.com/item?id=51003493",
+    "points": 83,
+    "comments": 12,
+    "created": "2026-12-22T08:37:11Z"
   },
   {
     "slug": "hn-50936289",

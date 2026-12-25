@@ -13,7 +13,7 @@
     "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
     "url": "https://news.ycombinator.com/item?id=51016411",
     "discussion": "https://news.ycombinator.com/item?id=51016411",
-    "points": 831,
+    "points": 836,
     "comments": 114,
     "created": "2026-12-23T00:28:03Z"
   },
@@ -23,7 +23,7 @@
     "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
     "discussion": "https://news.ycombinator.com/item?id=50975635",
     "points": 793,
-    "comments": 414,
+    "comments": 417,
     "created": "2026-12-20T11:13:15Z"
   },
   {
@@ -31,8 +31,8 @@
     "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
     "url": "https://news.ycombinator.com/item?id=51020354",
     "discussion": "https://news.ycombinator.com/item?id=51020354",
-    "points": 532,
-    "comments": 436,
+    "points": 533,
+    "comments": 438,
     "created": "2026-12-23T08:57:45Z"
   },
   {
@@ -40,9 +40,18 @@
     "title": "Ask HN: Books where one page holds what took you years to learn?",
     "url": "https://news.ycombinator.com/item?id=51028704",
     "discussion": "https://news.ycombinator.com/item?id=51028704",
-    "points": 358,
-    "comments": 350,
+    "points": 385,
+    "comments": 381,
     "created": "2026-12-23T20:49:18Z"
+  },
+  {
+    "slug": "hn-50989948",
+    "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+    "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+    "discussion": "https://news.ycombinator.com/item?id=50989948",
+    "points": 367,
+    "comments": 139,
+    "created": "2026-12-21T12:54:46Z"
   },
   {
     "slug": "hn-51010557",
@@ -50,7 +59,7 @@
     "url": "https://news.ycombinator.com/item?id=51010557",
     "discussion": "https://news.ycombinator.com/item?id=51010557",
     "points": 354,
-    "comments": 187,
+    "comments": 186,
     "created": "2026-12-22T18:00:00Z"
   },
   {
@@ -58,7 +67,7 @@
     "title": "GLM-5.4 Weights Released",
     "url": "https://huggingface.co/zai-org/GLM-5.4",
     "discussion": "https://news.ycombinator.com/item?id=51023701",
-    "points": 343,
+    "points": 345,
     "comments": 69,
     "created": "2026-12-23T14:42:01Z"
   },
@@ -67,8 +76,8 @@
     "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
     "url": "https://github.com/erfanzar/inferrex",
     "discussion": "https://news.ycombinator.com/item?id=51022963",
-    "points": 328,
-    "comments": 98,
+    "points": 333,
+    "comments": 108,
     "created": "2026-12-23T13:43:24Z"
   },
   {
@@ -77,7 +86,7 @@
     "url": "https://github.com/marcoarment/flame",
     "discussion": "https://news.ycombinator.com/item?id=50945868",
     "points": 251,
-    "comments": 123,
+    "comments": 124,
     "created": "2026-12-18T01:47:45Z"
   },
   {
@@ -103,8 +112,8 @@
     "title": "Ugly (but fast) dot product",
     "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
     "discussion": "https://news.ycombinator.com/item?id=51014394",
-    "points": 109,
-    "comments": 36,
+    "points": 120,
+    "comments": 42,
     "created": "2026-12-22T21:57:43Z"
   },
   {
@@ -130,7 +139,7 @@
     "title": "A vet who bought a field near Mantua and turned it into a haven for waterbirds",
     "url": "https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/",
     "discussion": "https://news.ycombinator.com/item?id=51003493",
-    "points": 94,
+    "points": 97,
     "comments": 14,
     "created": "2026-12-22T08:37:11Z"
   },
@@ -149,7 +158,7 @@
     "url": "https://news.ycombinator.com/item?id=51017485",
     "discussion": "https://news.ycombinator.com/item?id=51017485",
     "points": 86,
-    "comments": 134,
+    "comments": 135,
     "created": "2026-12-23T02:26:06Z"
   }
 ]

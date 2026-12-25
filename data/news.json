@@ -13,7 +13,7 @@
     "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
     "url": "https://news.ycombinator.com/item?id=51016411",
     "discussion": "https://news.ycombinator.com/item?id=51016411",
-    "points": 837,
+    "points": 839,
     "comments": 114,
     "created": "2026-12-23T00:28:03Z"
   },
@@ -22,7 +22,7 @@
     "title": "Cloudflare blocks users who try to avoid being fingerprinted",
     "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
     "discussion": "https://news.ycombinator.com/item?id=50975635",
-    "points": 793,
+    "points": 795,
     "comments": 417,
     "created": "2026-12-20T11:13:15Z"
   },
@@ -31,8 +31,8 @@
     "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
     "url": "https://news.ycombinator.com/item?id=51020354",
     "discussion": "https://news.ycombinator.com/item?id=51020354",
-    "points": 536,
-    "comments": 440,
+    "points": 537,
+    "comments": 441,
     "created": "2026-12-23T08:57:45Z"
   },
   {
@@ -40,8 +40,8 @@
     "title": "Ask HN: Books where one page holds what took you years to learn?",
     "url": "https://news.ycombinator.com/item?id=51028704",
     "discussion": "https://news.ycombinator.com/item?id=51028704",
-    "points": 401,
-    "comments": 390,
+    "points": 422,
+    "comments": 395,
     "created": "2026-12-23T20:49:18Z"
   },
   {
@@ -58,7 +58,7 @@
     "title": "Anthropic is speedrunning the \"trust\" problem",
     "url": "https://news.ycombinator.com/item?id=51010557",
     "discussion": "https://news.ycombinator.com/item?id=51010557",
-    "points": 354,
+    "points": 355,
     "comments": 186,
     "created": "2026-12-22T18:00:00Z"
   },
@@ -67,7 +67,7 @@
     "title": "GLM-5.4 Weights Released",
     "url": "https://huggingface.co/zai-org/GLM-5.4",
     "discussion": "https://news.ycombinator.com/item?id=51023701",
-    "points": 348,
+    "points": 350,
     "comments": 70,
     "created": "2026-12-23T14:42:01Z"
   },
@@ -76,7 +76,7 @@
     "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
     "url": "https://github.com/erfanzar/inferrex",
     "discussion": "https://news.ycombinator.com/item?id=51022963",
-    "points": 335,
+    "points": 336,
     "comments": 108,
     "created": "2026-12-23T13:43:24Z"
   },
@@ -88,6 +88,15 @@
     "points": 197,
     "comments": 7,
     "created": "2026-12-22T20:11:22Z"
+  },
+  {
+    "slug": "hn-50967977",
+    "title": "Brilliant computer chip Diné weaving",
+    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+    "discussion": "https://news.ycombinator.com/item?id=50967977",
+    "points": 192,
+    "comments": 21,
+    "created": "2026-12-19T17:58:06Z"
   },
   {
     "slug": "hn-51001011",
@@ -103,18 +112,9 @@
     "title": "Ugly (but fast) dot product",
     "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
     "discussion": "https://news.ycombinator.com/item?id=51014394",
-    "points": 126,
-    "comments": 45,
+    "points": 131,
+    "comments": 47,
     "created": "2026-12-22T21:57:43Z"
-  },
-  {
-    "slug": "hn-50953555",
-    "title": "Ask HN: Intentional Typos on HN?",
-    "url": "https://news.ycombinator.com/item?id=50953555",
-    "discussion": "https://news.ycombinator.com/item?id=50953555",
-    "points": 101,
-    "comments": 182,
-    "created": "2026-12-18T16:31:04Z"
   },
   {
     "slug": "hn-50966500",
@@ -135,15 +135,6 @@
     "created": "2026-12-22T08:37:11Z"
   },
   {
-    "slug": "hn-50952125",
-    "title": "Show HN: Which way should your coffee lid hole point?",
-    "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
-    "discussion": "https://news.ycombinator.com/item?id=50952125",
-    "points": 88,
-    "comments": 60,
-    "created": "2026-12-18T14:41:45Z"
-  },
-  {
     "slug": "hn-51017485",
     "title": "Ask HN: AI Labs, are there adults in the room?",
     "url": "https://news.ycombinator.com/item?id=51017485",
@@ -157,8 +148,17 @@
     "title": "A surgery could help prosthetics feel like a natural extension of the body",
     "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
     "discussion": "https://news.ycombinator.com/item?id=51031019",
-    "points": 55,
-    "comments": 6,
+    "points": 60,
+    "comments": 7,
     "created": "2026-12-24T00:09:53Z"
+  },
+  {
+    "slug": "hn-51050198",
+    "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+    "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+    "discussion": "https://news.ycombinator.com/item?id=51050198",
+    "points": 58,
+    "comments": 10,
+    "created": "2026-12-25T14:59:14Z"
   }
 ]

@@ -14,7 +14,7 @@
     "url": "https://news.ycombinator.com/item?id=51016411",
     "discussion": "https://news.ycombinator.com/item?id=51016411",
     "points": 839,
-    "comments": 114,
+    "comments": 116,
     "created": "2026-12-23T00:28:03Z"
   },
   {
@@ -22,7 +22,7 @@
     "title": "Cloudflare blocks users who try to avoid being fingerprinted",
     "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
     "discussion": "https://news.ycombinator.com/item?id=50975635",
-    "points": 795,
+    "points": 796,
     "comments": 417,
     "created": "2026-12-20T11:13:15Z"
   },
@@ -32,7 +32,7 @@
     "url": "https://news.ycombinator.com/item?id=51020354",
     "discussion": "https://news.ycombinator.com/item?id=51020354",
     "points": 537,
-    "comments": 441,
+    "comments": 442,
     "created": "2026-12-23T08:57:45Z"
   },
   {
@@ -40,8 +40,8 @@
     "title": "Ask HN: Books where one page holds what took you years to learn?",
     "url": "https://news.ycombinator.com/item?id=51028704",
     "discussion": "https://news.ycombinator.com/item?id=51028704",
-    "points": 422,
-    "comments": 395,
+    "points": 436,
+    "comments": 403,
     "created": "2026-12-23T20:49:18Z"
   },
   {
@@ -49,7 +49,7 @@
     "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
     "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
     "discussion": "https://news.ycombinator.com/item?id=50989948",
-    "points": 367,
+    "points": 369,
     "comments": 139,
     "created": "2026-12-21T12:54:46Z"
   },
@@ -67,8 +67,8 @@
     "title": "GLM-5.4 Weights Released",
     "url": "https://huggingface.co/zai-org/GLM-5.4",
     "discussion": "https://news.ycombinator.com/item?id=51023701",
-    "points": 350,
-    "comments": 70,
+    "points": 351,
+    "comments": 71,
     "created": "2026-12-23T14:42:01Z"
   },
   {
@@ -77,7 +77,7 @@
     "url": "https://github.com/erfanzar/inferrex",
     "discussion": "https://news.ycombinator.com/item?id=51022963",
     "points": 336,
-    "comments": 108,
+    "comments": 109,
     "created": "2026-12-23T13:43:24Z"
   },
   {
@@ -117,6 +117,15 @@
     "created": "2026-12-22T21:57:43Z"
   },
   {
+    "slug": "hn-51053147",
+    "title": "Ask HN: What fiction books have you been reading in 2026?",
+    "url": "https://news.ycombinator.com/item?id=51053147",
+    "discussion": "https://news.ycombinator.com/item?id=51053147",
+    "points": 119,
+    "comments": 262,
+    "created": "2026-12-25T19:53:20Z"
+  },
+  {
     "slug": "hn-50966500",
     "title": "Linux in the Land of LLMs [video]",
     "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
@@ -144,21 +153,21 @@
     "created": "2026-12-23T02:26:06Z"
   },
   {
-    "slug": "hn-51031019",
-    "title": "A surgery could help prosthetics feel like a natural extension of the body",
-    "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
-    "discussion": "https://news.ycombinator.com/item?id=51031019",
-    "points": 60,
-    "comments": 7,
-    "created": "2026-12-24T00:09:53Z"
-  },
-  {
     "slug": "hn-51050198",
     "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
     "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
     "discussion": "https://news.ycombinator.com/item?id=51050198",
-    "points": 58,
-    "comments": 10,
+    "points": 68,
+    "comments": 13,
     "created": "2026-12-25T14:59:14Z"
+  },
+  {
+    "slug": "hn-51031019",
+    "title": "A surgery could help prosthetics feel like a natural extension of the body",
+    "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
+    "discussion": "https://news.ycombinator.com/item?id=51031019",
+    "points": 62,
+    "comments": 7,
+    "created": "2026-12-24T00:09:53Z"
   }
 ]

@@ -5,7 +5,7 @@
     "url": "https://commontraces.org/",
     "discussion": "https://news.ycombinator.com/item?id=50996047",
     "points": 946,
-    "comments": 269,
+    "comments": 270,
     "created": "2026-12-21T19:52:37Z"
   },
   {
@@ -22,8 +22,8 @@
     "title": "Ask HN: What fiction books have you been reading in 2026?",
     "url": "https://news.ycombinator.com/item?id=51053147",
     "discussion": "https://news.ycombinator.com/item?id=51053147",
-    "points": 624,
-    "comments": 920,
+    "points": 633,
+    "comments": 930,
     "created": "2026-12-25T19:53:20Z"
   },
   {
@@ -40,8 +40,8 @@
     "title": "Ask HN: Books where one page holds what took you years to learn?",
     "url": "https://news.ycombinator.com/item?id=51028704",
     "discussion": "https://news.ycombinator.com/item?id=51028704",
-    "points": 458,
-    "comments": 408,
+    "points": 460,
+    "comments": 409,
     "created": "2026-12-23T20:49:18Z"
   },
   {
@@ -63,6 +63,24 @@
     "created": "2026-12-22T18:00:00Z"
   },
   {
+    "slug": "hn-51023701",
+    "title": "GLM-5.4 Weights Released",
+    "url": "https://huggingface.co/zai-org/GLM-5.4",
+    "discussion": "https://news.ycombinator.com/item?id=51023701",
+    "points": 352,
+    "comments": 71,
+    "created": "2026-12-23T14:42:01Z"
+  },
+  {
+    "slug": "hn-51063238",
+    "title": "Ask HN: What is with the whole stop reading code posts?",
+    "url": "https://news.ycombinator.com/item?id=51063238",
+    "discussion": "https://news.ycombinator.com/item?id=51063238",
+    "points": 339,
+    "comments": 315,
+    "created": "2026-12-26T16:42:17Z"
+  },
+  {
     "slug": "hn-51022963",
     "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
     "url": "https://github.com/erfanzar/inferrex",
@@ -72,21 +90,12 @@
     "created": "2026-12-23T13:43:24Z"
   },
   {
-    "slug": "hn-51063238",
-    "title": "Ask HN: What is with the whole stop reading code posts?",
-    "url": "https://news.ycombinator.com/item?id=51063238",
-    "discussion": "https://news.ycombinator.com/item?id=51063238",
-    "points": 318,
-    "comments": 303,
-    "created": "2026-12-26T16:42:17Z"
-  },
-  {
     "slug": "hn-51054983",
     "title": "Evil Attractor States in LLMs",
     "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
     "discussion": "https://news.ycombinator.com/item?id=51054983",
-    "points": 248,
-    "comments": 171,
+    "points": 252,
+    "comments": 172,
     "created": "2026-12-25T23:17:07Z"
   },
   {
@@ -94,8 +103,8 @@
     "title": "Abandonment of safe medical advice by LLMs under patient resistance",
     "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
     "discussion": "https://news.ycombinator.com/item?id=51058031",
-    "points": 213,
-    "comments": 215,
+    "points": 215,
+    "comments": 223,
     "created": "2026-12-26T06:21:09Z"
   },
   {
@@ -121,8 +130,8 @@
     "title": "Ugly (but fast) dot product",
     "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
     "discussion": "https://news.ycombinator.com/item?id=51014394",
-    "points": 133,
-    "comments": 47,
+    "points": 134,
+    "comments": 48,
     "created": "2026-12-22T21:57:43Z"
   },
   {
@@ -160,5 +169,14 @@
     "points": 67,
     "comments": 7,
     "created": "2026-12-24T00:09:53Z"
+  },
+  {
+    "slug": "hn-51073954",
+    "title": "Ask HN: What software is made by humans?",
+    "url": "https://news.ycombinator.com/item?id=51073954",
+    "discussion": "https://news.ycombinator.com/item?id=51073954",
+    "points": 55,
+    "comments": 63,
+    "created": "2026-12-27T14:08:15Z"
   }
 ]

@@ -22,8 +22,8 @@
     "title": "Ask HN: What fiction books have you been reading in 2026?",
     "url": "https://news.ycombinator.com/item?id=51053147",
     "discussion": "https://news.ycombinator.com/item?id=51053147",
-    "points": 637,
-    "comments": 931,
+    "points": 641,
+    "comments": 941,
     "created": "2026-12-25T19:53:20Z"
   },
   {
@@ -32,7 +32,7 @@
     "url": "https://news.ycombinator.com/item?id=51020354",
     "discussion": "https://news.ycombinator.com/item?id=51020354",
     "points": 541,
-    "comments": 442,
+    "comments": 443,
     "created": "2026-12-23T08:57:45Z"
   },
   {
@@ -40,7 +40,7 @@
     "title": "Ask HN: Books where one page holds what took you years to learn?",
     "url": "https://news.ycombinator.com/item?id=51028704",
     "discussion": "https://news.ycombinator.com/item?id=51028704",
-    "points": 460,
+    "points": 461,
     "comments": 409,
     "created": "2026-12-23T20:49:18Z"
   },
@@ -63,6 +63,15 @@
     "created": "2026-12-22T18:00:00Z"
   },
   {
+    "slug": "hn-51063238",
+    "title": "Ask HN: What is with the whole stop reading code posts?",
+    "url": "https://news.ycombinator.com/item?id=51063238",
+    "discussion": "https://news.ycombinator.com/item?id=51063238",
+    "points": 353,
+    "comments": 325,
+    "created": "2026-12-26T16:42:17Z"
+  },
+  {
     "slug": "hn-51023701",
     "title": "GLM-5.4 Weights Released",
     "url": "https://huggingface.co/zai-org/GLM-5.4",
@@ -70,15 +79,6 @@
     "points": 352,
     "comments": 71,
     "created": "2026-12-23T14:42:01Z"
-  },
-  {
-    "slug": "hn-51063238",
-    "title": "Ask HN: What is with the whole stop reading code posts?",
-    "url": "https://news.ycombinator.com/item?id=51063238",
-    "discussion": "https://news.ycombinator.com/item?id=51063238",
-    "points": 347,
-    "comments": 322,
-    "created": "2026-12-26T16:42:17Z"
   },
   {
     "slug": "hn-51022963",
@@ -94,7 +94,7 @@
     "title": "Evil Attractor States in LLMs",
     "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
     "discussion": "https://news.ycombinator.com/item?id=51054983",
-    "points": 253,
+    "points": 254,
     "comments": 172,
     "created": "2026-12-25T23:17:07Z"
   },
@@ -103,8 +103,8 @@
     "title": "Abandonment of safe medical advice by LLMs under patient resistance",
     "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
     "discussion": "https://news.ycombinator.com/item?id=51058031",
-    "points": 215,
-    "comments": 228,
+    "points": 218,
+    "comments": 230,
     "created": "2026-12-26T06:21:09Z"
   },
   {
@@ -175,8 +175,17 @@
     "title": "Ask HN: What software is made by humans?",
     "url": "https://news.ycombinator.com/item?id=51073954",
     "discussion": "https://news.ycombinator.com/item?id=51073954",
-    "points": 58,
-    "comments": 67,
+    "points": 59,
+    "comments": 70,
     "created": "2026-12-27T14:08:15Z"
+  },
+  {
+    "slug": "hn-51053043",
+    "title": "Ask HN: How to use left over tokens of LLM subscriptions",
+    "url": "https://news.ycombinator.com/item?id=51053043",
+    "discussion": "https://news.ycombinator.com/item?id=51053043",
+    "points": 51,
+    "comments": 33,
+    "created": "2026-12-25T19:42:37Z"
   }
 ]

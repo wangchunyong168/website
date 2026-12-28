@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="第四代时间管理日历：先放大石头，再排琐事。四象限、角色周计划与周复盘，可多设备同步。">
+  <meta property="og:title" content="四代日历 - 第四代时间管理">
+  <meta property="og:description" content="角色 · 大石头 · 四象限 · 周复盘。">
+  <meta property="og:type" content="website">
+  <title>四代日历 - AI 前沿速递</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/calendar.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container wide">
+      <a href="index.html" class="logo">AI 前沿速递</a>
+      <ul class="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="calendar.html" class="active">四代日历</a></li>
+        <li><a href="about.html">关于</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container cal">
+    <div class="cal-intro">
+      <h1>四代日历</h1>
+      <p>不是排满日程，而是先把<strong>大石头</strong>（重要但不紧急的事）放进每一周，再安排琐事。</p>
+    </div>
+
+    <div class="cal-toolbar">
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-view="week" role="tab">本周计划</button>
+        <button class="tab" data-view="matrix" role="tab">四象限</button>
+        <button class="tab" data-view="review" role="tab">周复盘</button>
+      </div>
+      <div class="week-nav">
+        <button class="icon-btn" id="prev-week" aria-label="上一周">‹</button>
+        <button class="icon-btn text" id="this-week">本周</button>
+        <span id="week-label" class="week-label"></span>
+        <button class="icon-btn" id="next-week" aria-label="下一周">›</button>
+      </div>
+      <button class="sync-btn" id="sync-btn" type="button"><span id="sync-status">本地模式</span></button>
+    </div>
+
+    <div id="app" aria-live="polite"></div>
+  </main>
+
+  <dialog id="task-dialog">
+    <form id="task-form" method="dialog">
+      <h2>编辑任务</h2>
+      <label>标题<input id="f-title" maxlength="200" required></label>
+      <div class="row">
+        <label>象限
+          <select id="f-q">
+            <option value="1">Ⅰ 紧急 · 重要</option>
+            <option value="2">Ⅱ 不紧急 · 重要</option>
+            <option value="3">Ⅲ 紧急 · 不重要</option>
+            <option value="4">Ⅳ 不紧急 · 不重要</option>
+          </select>
+        </label>
+        <label>角色<select id="f-role"></select></label>
+      </div>
+      <div class="row">
+        <label>日期（留空 = 仅属于本周）<input id="f-date" type="date"></label>
+      </div>
+      <label class="check"><input id="f-rock" type="checkbox"> 这是本周的大石头</label>
+      <label class="check"><input id="f-done" type="checkbox"> 已完成</label>
+      <div class="actions">
+        <button type="button" class="btn-ghost danger" id="f-delete">删除</button>
+        <span class="spacer"></span>
+        <button type="button" class="btn-ghost" id="f-cancel">取消</button>
+        <button type="submit" class="btn">保存</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="sync-dialog">
+    <div id="sync-body"></div>
+    <div class="actions"><span class="spacer"></span><button type="button" class="btn-ghost" id="sync-close">关闭</button></div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>灵感来自《高效能人士的七个习惯》与《要事第一》 · &copy; <span id="year"></span> AI 前沿速递</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/calendar-config.js"></script>
+  <script src="js/calendar.js"></script>
+</body>
+</html>

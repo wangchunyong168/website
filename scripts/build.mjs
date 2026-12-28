@@ -59,6 +59,7 @@ function page(it) {
       <a href="../index.html" class="logo">${SITE_NAME}</a>
       <ul class="nav-links">
         <li><a href="../index.html">首页</a></li>
+        <li><a href="../calendar.html">四代日历</a></li>
         <li><a href="../about.html">关于</a></li>
       </ul>
     </nav>
@@ -89,6 +90,7 @@ const lastmod = meta.updated;
 const urls = [
   { loc: `${SITE}/`, lastmod },
   { loc: `${SITE}/about.html`, lastmod },
+  { loc: `${SITE}/calendar.html`, lastmod },
   ...items.map((it) => ({ loc: `${SITE}/items/${it.slug}.html`, lastmod: it.date })),
 ];
 await writeFile(new URL('sitemap.xml', ROOT),

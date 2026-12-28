@@ -1,0 +1,14 @@
+{
+  "name": "g4cal-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "四代日历同步 API：阿里云函数计算 + 表格存储 Tablestore",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js && node test-auth.js"
+  },
+  "dependencies": {
+    "nodemailer": "^6.10.1",
+    "tablestore": "^5.5.0"
+  }
+}

@@ -1,0 +1,37 @@
+# Serverless Devs 部署配置（函数计算 FC 3.0）。步骤见 README.md「部署步骤」
+# 所有可变值和密钥都从部署终端的环境变量读取（${env('NAME')}），不要把真实值写进本文件后提交。
+edition: 3.0.0
+name: g4cal
+access: default
+
+resources:
+  g4cal-api:
+    component: fc3
+    props:
+      region: ${env('G4_REGION')}                # 如 cn-hangzhou
+      functionName: g4cal-api
+      runtime: nodejs20
+      code: ./
+      handler: index.handler
+      memorySize: 256
+      timeout: 15
+      instanceConcurrency: 10
+      # 函数角色：只授予对 g4cal 表的 GetRow/PutRow/GetRange，见 README
+      role: acs:ram::${env('ACCOUNT_ID')}:role/${env('G4_ROLE_NAME')}
+      environmentVariables:
+        OTS_ENDPOINT: ${env('OTS_ENDPOINT')}     # Tablestore 公网访问地址
+        OTS_INSTANCE: ${env('OTS_INSTANCE')}
+        OTS_TABLE: g4cal
+        ALLOWED_ORIGIN: https://wangchunyong.tech
+        JWT_SECRET: ${env('JWT_SECRET')}
+        SMTP_HOST: smtpdm.aliyun.com
+        SMTP_PORT: '465'
+        SMTP_USER: ${env('SMTP_USER')}           # 如 no-reply@mail.wangchunyong.tech
+        SMTP_PASS: ${env('SMTP_PASS')}
+        MAIL_FROM: ${env('SMTP_USER')}
+      triggers:
+        - triggerName: http
+          triggerType: http
+          triggerConfig:
+            authType: anonymous
+            methods: [POST, OPTIONS]

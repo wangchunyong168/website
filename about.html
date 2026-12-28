@@ -3,14 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="关于本网站">
-  <title>我的网站 - 关于</title>
+  <meta name="description" content="用 AI 和自动化，帮人把时间花在真正重要的事上。关于本站、作者，以及合作方式。">
+  <meta property="og:title" content="关于 - AI 前沿速递">
+  <meta property="og:description" content="用 AI 和自动化，帮人把时间花在真正重要的事上。">
+  <meta property="og:type" content="website">
+  <title>关于 - AI 前沿速递</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/about.css">
 </head>
 <body>
   <header class="site-header">
     <nav class="nav container">
-      <a href="index.html" class="logo">My Site</a>
+      <a href="index.html" class="logo">AI 前沿速递</a>
       <ul class="nav-links">
         <li><a href="index.html">首页</a></li>
         <li><a href="calendar.html">四代日历</a></li>
@@ -20,25 +24,39 @@
   </header>
 
   <main>
-    <section class="page container">
-      <h1>关于本站</h1>
-      <p>这是一个使用纯 HTML、CSS 和 JavaScript 构建的静态网站模板。</p>
-      <p>你可以在此基础上自由修改内容、样式和脚本，快速搭建自己的网站。</p>
+    <section class="about-hero">
+      <div class="container">
+        <h1>把时间花在真正重要的事上</h1>
+        <p>我是 Jack Wang，做 AI 自动化和软件开发。这个网站放着我做的两个小工具，一个帮你更快获得信息，一个帮你决定什么值得花时间。</p>
+      </div>
+    </section>
 
-      <h2>目录结构</h2>
-      <ul class="list">
-        <li><code>index.html</code> — 首页</li>
-        <li><code>about.html</code> — 关于页面</li>
-        <li><code>404.html</code> — 404 错误页面</li>
-        <li><code>css/style.css</code> — 全局样式</li>
-        <li><code>js/main.js</code> — 全局脚本</li>
-      </ul>
+    <section class="container block">
+      <h2>这里有什么</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>AI 前沿速递</h3>
+          <p>每 3 小时自动汇总 GitHub 热门 AI 项目、Hacker News 热议和 arXiv 最新论文，几分钟就能知道这个领域最近在发生什么。</p>
+          <p class="links"><a href="index.html">去看看 →</a><a href="rss.xml">RSS 订阅</a></p>
+        </article>
+        <article class="card">
+          <h3>四代日历</h3>
+          <p>基于《高效能人士的七个习惯》的第四代时间管理：先把「重要但不紧急」的大石头放进每一周，再安排琐事。免费使用，邮箱登录后可多设备同步。</p>
+          <p class="links"><a href="calendar.html">开始使用 →</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container block contact">
+      <h2>联系我</h2>
+      <p>有想法、发现了问题，或者想聊聊合作，欢迎联系。</p>
+      <p><a class="btn" href="https://github.com/wangchunyong168" target="_blank" rel="noopener noreferrer">在 GitHub 上找我</a></p>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; <span id="year"></span> My Site. All rights reserved.</p>
+      <p>数据来源：GitHub、Hacker News、arXiv · &copy; <span id="year"></span> AI 前沿速递</p>
     </div>
   </footer>
 

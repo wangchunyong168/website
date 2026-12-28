@@ -1,0 +1,18 @@
+/* ========== 关于页 ========== */
+.about-hero { background: var(--bg-alt); padding: 3.5rem 0 3rem; }
+.about-hero h1 { font-size: 2rem; margin-bottom: 0.75rem; }
+.about-hero p { max-width: 42rem; font-size: 1.1rem; color: var(--text-light); }
+
+.block { padding-top: 2.5rem; }
+.block h2 { font-size: 1.4rem; margin-bottom: 0.9rem; }
+.block p { max-width: 46rem; margin-bottom: 0.8rem; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem; }
+.cards .card { padding: 1.5rem; }
+.cards .card h3 { font-size: 1.1rem; margin-bottom: 0.5rem; }
+.cards .card p { margin-bottom: 0.6rem; }
+.cards .links { display: flex; gap: 1.25rem; margin-top: 0.75rem; font-weight: 600; }
+.cards .links a { color: var(--primary); text-decoration: none; }
+.cards .links a:hover { text-decoration: underline; }
+
+.contact { padding-bottom: 3rem; }

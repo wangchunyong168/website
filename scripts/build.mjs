@@ -76,6 +76,7 @@ function page(it) {
     </article>
   </main>
   <footer class="site-footer"><div class="container"><p>数据来源：GitHub、Hacker News、arXiv · ${SITE_NAME}</p></div></footer>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a3717aa5c068451c9755da24579cf321"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
 `;

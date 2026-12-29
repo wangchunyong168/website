@@ -13,7 +13,7 @@ resources:
       runtime: nodejs20
       code: ./
       handler: index.handler
-      memorySize: 256
+      memorySize: 512
       timeout: 15
       instanceConcurrency: 10
       # 函数角色：只授予对 g4cal 表的 GetRow/PutRow/GetRange，见 README

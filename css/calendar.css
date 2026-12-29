@@ -118,3 +118,10 @@ dialog summary { cursor: pointer; font-size: 0.82rem; color: var(--text-light); 
 dialog .hint { color: var(--text-light); font-size: 0.82rem; }
 .sync-btn.login { background: var(--primary); border-color: var(--primary); color: #fff; font-weight: 600; font-size: 0.85rem; padding: 0.35rem 1rem; }
 .sync-btn.login:hover { background: var(--primary-dark); }
+.seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; margin-bottom: 0.75rem; }
+.seg button { border: 0; background: var(--bg); color: var(--text-light); padding: 0.35rem 1.1rem; font: inherit; font-size: 0.85rem; cursor: pointer; }
+.seg button.on { background: var(--primary); color: #fff; font-weight: 600; }
+.linkbtn { background: none; border: 0; padding: 0; color: var(--primary); font: inherit; font-size: 0.82rem; cursor: pointer; }
+.linkbtn:hover { text-decoration: underline; }
+.links-row { display: flex; gap: 1.25rem; margin-top: 0.6rem; }
+dialog form { margin: 0; }

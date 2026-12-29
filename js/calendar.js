@@ -59,7 +59,7 @@
       var s = JSON.parse(localStorage.getItem(STORE_KEY));
       if (s && s.items) return s;
     } catch (e) { /* 隐私模式等：退化为内存 */ }
-    return { items: {}, dirty: {}, cursor: 0, syncKey: '', invite: '', token: '', email: '', seeded: false };
+    return { items: {}, dirty: {}, cursor: 0, syncKey: '', invite: '', token: '', email: '', hasPassword: false, seeded: false };
   }
   function save() {
     try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) { /* ignore */ }
@@ -350,7 +350,7 @@
     return fetch(API + '/sync', { method: 'POST', headers: headers, body: JSON.stringify({ since: state.cursor, changes: changes }) })
       .then(function (r) {
         if (r.status === 401) {
-          if (state.token) { state.token = ''; state.email = ''; save(); throw new Error('登录已过期，请重新登录'); }
+          if (state.token) { state.token = ''; state.email = ''; save(); throw new Error('登录已失效，请重新登录（可能已在其他设备修改了密码）'); }
           throw new Error('同步密钥无效');
         }
         if (r.status === 403) throw new Error('需要有效的邀请码');
@@ -384,45 +384,122 @@
       .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { status: r.status, json: j }; }); });
   }
 
-  // 登录视图：邮箱 → 验证码
-  function loginView(body) {
-    var msg = h('p', { class: 'warn', text: '' });
-    var email = h('input', { type: 'email', placeholder: 'you@example.com', autocomplete: 'email', maxLength: 254 });
-    var code = h('input', { type: 'text', inputMode: 'numeric', maxLength: 6, placeholder: '6 位验证码', autocomplete: 'one-time-code' });
-    var codeBox = h('div', { hidden: true }, [h('label', { text: '验证码' }, [code]), h('div', { class: 'actions' }, [
-      h('button', { class: 'btn', type: 'button', text: '登录', onclick: function () {
-        msg.textContent = '';
-        postJson('/auth/verify', { email: email.value, code: code.value }).then(function (r) {
-          if (r.status === 200) {
-            state.token = r.json.token; state.email = r.json.email; state.syncKey = '';
-            markAllDirty(); save(); openSync(); sync();
-          } else if (r.status === 429) msg.textContent = '尝试次数过多，请重新获取验证码';
-          else msg.textContent = '验证码错误或已过期';
-        }).catch(function () { msg.textContent = '网络错误，请稍后重试'; });
-      } })
-    ])]);
-    var sendBtn = h('button', { class: 'btn', type: 'button', text: '发送验证码', onclick: function () {
-      msg.textContent = '';
-      sendBtn.disabled = true;
-      postJson('/auth/request', { email: email.value }).then(function (r) {
-        if (r.status === 200) { codeBox.hidden = false; code.focus(); msg.textContent = '验证码已发送到邮箱，10 分钟内有效。没收到请查看垃圾邮件。'; }
-        else if (r.status === 400) msg.textContent = '邮箱格式不正确';
-        else if (r.status === 429) msg.textContent = '发送太频繁，请 ' + (r.json.retryAfter || 60) + ' 秒后再试';
-        else if (r.status === 503) msg.textContent = '服务端尚未配置邮件登录';
-        else msg.textContent = '发送失败，请稍后重试';
-      }).catch(function () { msg.textContent = '网络错误，请稍后重试'; })
-        .then(function () { sendBtn.disabled = false; });
-    } });
+  var lastEmail = '';
+  function onAuthed(j) {
+    state.token = j.token; state.email = j.email; state.hasPassword = !!j.hasPassword; state.syncKey = '';
+    markAllDirty(); save(); openSync(); sync();
+  }
+  function waitText(sec) { return sec >= 60 ? Math.ceil(sec / 60) + ' 分钟' : sec + ' 秒'; }
 
-    var keyBox = h('div');
-    body.appendChild(h('h2', { text: '登录以同步数据' }));
-    body.appendChild(h('p', { text: '用邮箱登录，数据保存到云端，可在多台设备使用。无需密码，输入邮箱收验证码即可（首次登录自动注册）。本机已有的数据会一并同步到账号。' }));
-    body.appendChild(h('label', { text: '邮箱' }, [email]));
-    body.appendChild(h('div', { class: 'actions' }, [sendBtn]));
-    body.appendChild(codeBox);
+  // 登录弹窗：mode = login（邮箱+密码）| register（注册）| reset（重置/设置密码）| code（验证码登录）
+  // preset：已登录用户在应用内设置/修改密码时，邮箱固定为当前账号
+  var TITLES = { login: '登录', register: '注册', reset: '重置密码', code: '验证码登录' };
+  function loginView(body, mode, preset) {
+    var needCode = mode !== 'login';
+    var needPw = mode === 'register' || mode === 'reset';
+    var email = h('input', { type: 'email', placeholder: 'you@example.com', autocomplete: 'email', maxLength: 254, value: preset || lastEmail, readOnly: !!preset });
+    var pw = h('input', { type: 'password', placeholder: needPw ? '新密码（至少 8 位）' : '密码', autocomplete: needPw ? 'new-password' : 'current-password', maxLength: 128 });
+    var code = h('input', { type: 'text', inputMode: 'numeric', maxLength: 6, placeholder: '6 位验证码', autocomplete: 'one-time-code' });
+    var msg = h('p', { class: 'warn' });
+    var sent = false;
+    var finalText = { login: '登录', register: '注册并登录', reset: preset ? '保存密码' : '重置密码并登录', code: '登录' }[mode];
+    var submitBtn = h('button', { class: 'btn', type: 'submit', text: needCode ? '发送验证码' : '登录' });
+
+    var codeBox = h('div', { hidden: true }, [
+      h('label', { text: '验证码' }, [code]),
+      needPw ? h('label', { text: '设置密码' }, [pw]) : null,
+      h('p', { class: 'hint' }, [h('button', { class: 'linkbtn', type: 'button', text: '没收到？重新发送', onclick: function () { sendCode(); } })])
+    ]);
+
+    function busy(b) { submitBtn.disabled = b; }
+    function netError() { msg.textContent = '网络错误，请稍后重试'; }
+
+    function sendCode() {
+      msg.textContent = '';
+      busy(true);
+      postJson('/auth/request', { email: email.value.trim() }).then(function (r) {
+        if (r.status === 200) {
+          sent = true; codeBox.hidden = false; submitBtn.textContent = finalText; code.focus();
+          msg.textContent = '验证码已发送到邮箱，10 分钟内有效。没收到请查看垃圾邮件。';
+        } else if (r.status === 400) msg.textContent = '邮箱格式不正确';
+        else if (r.status === 429) msg.textContent = '发送太频繁，请 ' + waitText(r.json.retryAfter || 60) + '后再试';
+        else if (r.status === 503) msg.textContent = '服务端尚未配置邮件登录';
+        else msg.textContent = '邮件发送失败，请稍后重试';
+      }).catch(netError).then(function () { busy(false); });
+    }
+
+    function verify() {
+      var c = code.value.trim();
+      if (!/^\d{6}$/.test(c)) { msg.textContent = '请输入 6 位验证码'; return; }
+      if (needPw && (pw.value.length < 8 || pw.value.length > 128)) { msg.textContent = '密码需要 8 到 128 位'; return; }
+      msg.textContent = '';
+      busy(true);
+      var payload = { email: email.value.trim(), code: c };
+      if (needPw) payload.password = pw.value;
+      postJson('/auth/verify', payload).then(function (r) {
+        if (r.status === 200) return onAuthed(r.json);
+        if (r.status === 429) msg.textContent = '尝试次数过多，请重新获取验证码';
+        else if (r.status === 400) msg.textContent = '密码需要 8 到 128 位';
+        else msg.textContent = '验证码错误或已过期';
+      }).catch(netError).then(function () { busy(false); });
+    }
+
+    function passwordLogin() {
+      if (!pw.value) { msg.textContent = '请输入密码'; return; }
+      msg.textContent = '';
+      busy(true);
+      postJson('/auth/login', { email: email.value.trim(), password: pw.value }).then(function (r) {
+        if (r.status === 200) return onAuthed(r.json);
+        if (r.status === 429) msg.textContent = '尝试次数过多，请 ' + waitText(r.json.retryAfter || 900) + '后再试，或用下方的验证码登录';
+        else if (r.status === 400) msg.textContent = '邮箱格式不正确';
+        else msg.textContent = '邮箱或密码错误';
+      }).catch(netError).then(function () { busy(false); });
+    }
+
+    var form = h('form', { noValidate: true, onsubmit: function (e) {
+      e.preventDefault();
+      lastEmail = email.value.trim();
+      if (!lastEmail) { msg.textContent = '请输入邮箱'; return; }
+      if (mode === 'login') passwordLogin();
+      else if (!sent) sendCode();
+      else verify();
+    } }, [
+      h('label', { text: '邮箱' }, [email]),
+      mode === 'login' ? h('label', { text: '密码' }, [pw]) : null,
+      codeBox,
+      h('div', { class: 'actions' }, [submitBtn])
+    ]);
+
+    function go(m, p) { return function () { lastEmail = email.value.trim() || lastEmail; openSync(m, p); }; }
+    function link(text, fn) { return h('button', { class: 'linkbtn', type: 'button', text: text, onclick: fn }); }
+
+    var intro = {
+      login: '登录后数据保存到云端，可在多台设备使用。本机已有的数据会一并同步到账号。',
+      register: '用邮箱注册：我们会发送验证码确认邮箱，然后设置登录密码。',
+      reset: preset ? '我们会向 ' + preset + ' 发送验证码，验证后设置新密码。设置后，其他设备上的登录会失效，需要重新登录。'
+        : '输入注册邮箱，验证后设置新密码。重置后，其他设备上的登录会失效。',
+      code: '不想输密码时，可以用邮箱验证码登录。'
+    }[mode];
+
+    body.appendChild(h('h2', { text: preset ? '设置密码' : TITLES[mode] }));
+    if (!preset && (mode === 'login' || mode === 'register')) {
+      body.appendChild(h('div', { class: 'seg' }, [
+        h('button', { type: 'button', class: mode === 'login' ? 'on' : '', text: '登录', onclick: go('login') }),
+        h('button', { type: 'button', class: mode === 'register' ? 'on' : '', text: '注册', onclick: go('register') })
+      ]));
+    }
+    body.appendChild(h('p', { text: intro }));
+    body.appendChild(form);
     body.appendChild(msg);
-    body.appendChild(h('details', {}, [h('summary', { text: '高级：不用邮箱，使用同步密钥' }), keyBox]));
-    keyView(keyBox, true);
+    if (preset) body.appendChild(h('div', { class: 'links-row' }, [link('取消', function () { openSync(); })]));
+    else if (mode === 'login') body.appendChild(h('div', { class: 'links-row' }, [link('忘记密码？', go('reset')), link('用验证码登录', go('code'))]));
+    else if (mode === 'reset' || mode === 'code') body.appendChild(h('div', { class: 'links-row' }, [link('← 返回登录', go('login'))]));
+
+    if (!preset) {
+      var keyBox = h('div');
+      body.appendChild(h('details', {}, [h('summary', { text: '高级：不用邮箱，使用同步密钥' }), keyBox]));
+      keyView(keyBox, true);
+    }
   }
 
   // 同步密钥（无账号模式）；compact=true 表示嵌在登录视图的折叠区里
@@ -464,9 +541,11 @@
   function accountView(body) {
     body.appendChild(h('h2', { text: '已登录' }));
     body.appendChild(h('p', { text: state.email || '' }));
-    body.appendChild(h('p', { class: 'hint', text: '数据已与云端同步，在其他设备用同一邮箱登录即可看到。' }));
+    if (!state.hasPassword) body.appendChild(h('p', { class: 'warn', text: '你还没有设置密码，目前靠邮箱验证码登录。设置密码后登录更方便，邮件验证码只在忘记密码时才需要。' }));
+    else body.appendChild(h('p', { class: 'hint', text: '数据已与云端同步，在其他设备用同一邮箱登录即可看到。' }));
     body.appendChild(h('div', { class: 'actions' }, [
       h('button', { class: 'btn', type: 'button', text: '立即同步', onclick: function () { sync(); } }),
+      h('button', { class: 'btn-ghost', type: 'button', text: state.hasPassword ? '修改密码' : '设置密码', onclick: function () { openSync('reset', state.email); } }),
       h('span', { class: 'spacer' }),
       h('button', { class: 'btn-ghost danger', type: 'button', text: '退出登录', onclick: logout })
     ]));
@@ -478,27 +557,28 @@
       var pending = Object.keys(state.dirty).length;
       var tip = pending ? '还有 ' + pending + ' 项改动未能同步到云端，退出后将丢失。仍要退出？' : '退出后会清除本机数据（云端数据保留，重新登录即可恢复）。确定？';
       if (!confirm(tip)) return;
-      state = { items: {}, dirty: {}, cursor: 0, syncKey: '', invite: '', token: '', email: '', seeded: false };
+      state = { items: {}, dirty: {}, cursor: 0, syncKey: '', invite: '', token: '', email: '', hasPassword: false, seeded: false };
       syncMsg = '';
       seed(); save(); render(); openSync();
     });
   }
 
-  function openSync() {
+  function openSync(mode, preset) {
+    var m = typeof mode === 'string' ? mode : '';
     var body = $('sync-body');
     body.textContent = '';
     if (!API) {
       body.appendChild(h('h2', { text: '云同步' }));
       body.appendChild(h('p', { text: '尚未配置同步后端，数据仅保存在当前浏览器（清除站点数据会丢失）。' }));
       body.appendChild(h('p', { class: 'warn', text: '部署后端并在 js/calendar-config.js 填入地址后即可启用，步骤见仓库 backend/README.md。' }));
-    } else if (state.token) accountView(body);
-    else if (state.syncKey) keyView(body, false);
-    else loginView(body);
+    } else if (state.token && !m) accountView(body);
+    else if (state.syncKey && !m) keyView(body, false);
+    else loginView(body, m || 'login', preset);
     var dlg = $('sync-dialog');
     if (!dlg.open) dlg.showModal();
   }
 
-  $('sync-btn').addEventListener('click', openSync);
+  $('sync-btn').addEventListener('click', function () { openSync(); });
   $('sync-close').addEventListener('click', function () { $('sync-dialog').close(); });
 
   // ---------- 事件绑定 ----------

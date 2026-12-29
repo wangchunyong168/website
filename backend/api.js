@@ -1,10 +1,10 @@
 'use strict';
 // 路由层：FC 入口与本地服务共用。输入已解析的请求，返回 {status, json}；路径不匹配返回 null。
 const { handleSync } = require('./sync');
-const { requestCode, verifyCode } = require('./auth');
+const { requestCode, verifyCode, login } = require('./auth');
 
 async function handleApi({ path, bearer, invite, body }, { store, mailer, jwtSecret, inviteCode = '', now = Date.now() }) {
-  const route = (/\/(sync|auth\/request|auth\/verify)\/?$/.exec(path) || [])[1];
+  const route = (/\/(sync|auth\/request|auth\/verify|auth\/login)\/?$/.exec(path) || [])[1];
   if (!route) return null;
 
   if (route === 'sync') return handleSync(store, { bearer, invite, body }, { inviteCode, jwtSecret, now });
@@ -14,6 +14,7 @@ async function handleApi({ path, bearer, invite, body }, { store, mailer, jwtSec
     if (!mailer) return { status: 503, json: { error: 'mail not configured' } };
     return requestCode(store, mailer, body || {}, { secret: jwtSecret, now });
   }
+  if (route === 'auth/login') return login(store, body || {}, { secret: jwtSecret, now });
   return verifyCode(store, body || {}, { secret: jwtSecret, now });
 }
 

@@ -56,7 +56,10 @@ async function authenticate(store, bearer, invite, inviteCode, jwtSecret, now) {
   // 邮箱登录的 JWT（三段）优先；否则按同步密钥（uid.secret）处理
   if (jwtSecret && String(bearer || '').split('.').length === 3) {
     const t = verifyToken(bearer, jwtSecret, now);
-    return t ? { uid: t.uid } : null;
+    if (!t || !t.email) return null;
+    // 令牌版本号必须与账号当前版本一致：改密码/重置密码后，旧令牌立即失效
+    const u = await store.getKV('auth#email#' + t.email, '#');
+    return u && u.uid === t.uid && (u.ver || 0) === t.ver ? { uid: t.uid } : null;
   }
   const m = KEY_RE.exec(bearer || '');
   if (!m) return null;

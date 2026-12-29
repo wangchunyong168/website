@@ -1,5 +1,5 @@
 'use strict';
-// 函数计算 3.0 入口（Node.js 20，HTTP 触发器）。路由：POST /sync、/auth/request、/auth/verify
+// 函数计算 3.0 入口（Node.js 20，HTTP 触发器）。路由：POST /sync、/auth/request、/auth/verify、/auth/login
 // 环境变量：
 //   OTS_ENDPOINT, OTS_INSTANCE, OTS_TABLE
 //   ALLOWED_ORIGIN  默认 https://wangchunyong.tech
@@ -54,7 +54,7 @@ exports.handler = async (event, context) => {
     const headers = Object.fromEntries(Object.entries(req.headers || {}).map(([k, v]) => [k.toLowerCase(), v]));
 
     if (method === 'OPTIONS') return respond(204, undefined, origin);
-    if (method !== 'POST' || !/\/(sync|auth\/request|auth\/verify)\/?$/.test(path)) return respond(404, { error: 'not found' }, origin);
+    if (method !== 'POST' || !/\/(sync|auth\/request|auth\/verify|auth\/login)\/?$/.test(path)) return respond(404, { error: 'not found' }, origin);
 
     // 浏览器请求必须来自本站（CORS 之外的第二道防线；非浏览器客户端仍需有效凭证）
     if (headers.origin && headers.origin !== origin) return respond(403, { error: 'origin not allowed' }, origin);

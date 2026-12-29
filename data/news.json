@@ -13,8 +13,8 @@
     "title": "Ask HN: What fiction books have you been reading in 2026?",
     "url": "https://news.ycombinator.com/item?id=51053147",
     "discussion": "https://news.ycombinator.com/item?id=51053147",
-    "points": 648,
-    "comments": 948,
+    "points": 649,
+    "comments": 951,
     "created": "2026-12-25T19:53:20Z"
   },
   {
@@ -40,7 +40,7 @@
     "title": "Ask HN: What is with the whole stop reading code posts?",
     "url": "https://news.ycombinator.com/item?id=51063238",
     "discussion": "https://news.ycombinator.com/item?id=51063238",
-    "points": 357,
+    "points": 358,
     "comments": 333,
     "created": "2026-12-26T16:42:17Z"
   },
@@ -63,6 +63,15 @@
     "created": "2026-12-23T13:43:24Z"
   },
   {
+    "slug": "hn-51092820",
+    "title": "Tell HN: I am still not convinced",
+    "url": "https://news.ycombinator.com/item?id=51092820",
+    "discussion": "https://news.ycombinator.com/item?id=51092820",
+    "points": 275,
+    "comments": 228,
+    "created": "2026-12-28T19:28:44Z"
+  },
+  {
     "slug": "hn-51054983",
     "title": "Evil Attractor States in LLMs",
     "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
@@ -76,18 +85,9 @@
     "title": "Abandonment of safe medical advice by LLMs under patient resistance",
     "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
     "discussion": "https://news.ycombinator.com/item?id=51058031",
-    "points": 218,
-    "comments": 232,
+    "points": 219,
+    "comments": 235,
     "created": "2026-12-26T06:21:09Z"
-  },
-  {
-    "slug": "hn-51092820",
-    "title": "Tell HN: I am still not convinced",
-    "url": "https://news.ycombinator.com/item?id=51092820",
-    "discussion": "https://news.ycombinator.com/item?id=51092820",
-    "points": 212,
-    "comments": 178,
-    "created": "2026-12-28T19:28:44Z"
   },
   {
     "slug": "hn-51012583",
@@ -99,15 +99,6 @@
     "created": "2026-12-22T20:11:22Z"
   },
   {
-    "slug": "hn-51001011",
-    "title": "A map of almost 40k places in the US that have been renamed",
-    "url": "https://www.beautifulpublicdata.com/places-renamed/",
-    "discussion": "https://news.ycombinator.com/item?id=51001011",
-    "points": 136,
-    "comments": 167,
-    "created": "2026-12-22T02:39:45Z"
-  },
-  {
     "slug": "hn-51014394",
     "title": "Ugly (but fast) dot product",
     "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
@@ -115,6 +106,15 @@
     "points": 135,
     "comments": 48,
     "created": "2026-12-22T21:57:43Z"
+  },
+  {
+    "slug": "hn-51093891",
+    "title": "Regulators blamed brain injuries related to Six Flags' roller coaster on riders",
+    "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+    "discussion": "https://news.ycombinator.com/item?id=51093891",
+    "points": 124,
+    "comments": 32,
+    "created": "2026-12-28T20:39:24Z"
   },
   {
     "slug": "hn-51003493",
@@ -126,6 +126,15 @@
     "created": "2026-12-22T08:37:11Z"
   },
   {
+    "slug": "hn-51092087",
+    "title": "Why is everyone excited to be unemployed?",
+    "url": "https://foal.neocities.org/post/llm_programming",
+    "discussion": "https://news.ycombinator.com/item?id=51092087",
+    "points": 78,
+    "comments": 99,
+    "created": "2026-12-28T18:39:27Z"
+  },
+  {
     "slug": "hn-51050198",
     "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
     "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
@@ -133,15 +142,6 @@
     "points": 76,
     "comments": 14,
     "created": "2026-12-25T14:59:14Z"
-  },
-  {
-    "slug": "hn-51092087",
-    "title": "Why is everyone excited to be unemployed?",
-    "url": "https://foal.neocities.org/post/llm_programming",
-    "discussion": "https://news.ycombinator.com/item?id=51092087",
-    "points": 68,
-    "comments": 86,
-    "created": "2026-12-28T18:39:27Z"
   },
   {
     "slug": "hn-51031019",
@@ -157,8 +157,8 @@
     "title": "Doomerism is more exhausting than AI",
     "url": "https://news.ycombinator.com/item?id=51089986",
     "discussion": "https://news.ycombinator.com/item?id=51089986",
-    "points": 61,
-    "comments": 42,
+    "points": 62,
+    "comments": 43,
     "created": "2026-12-28T16:29:37Z"
   },
   {
@@ -166,7 +166,7 @@
     "title": "Ask HN: What software is made by humans?",
     "url": "https://news.ycombinator.com/item?id=51073954",
     "discussion": "https://news.ycombinator.com/item?id=51073954",
-    "points": 59,
+    "points": 61,
     "comments": 71,
     "created": "2026-12-27T14:08:15Z"
   },

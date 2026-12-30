@@ -5,24 +5,15 @@
     "url": "https://news.ycombinator.com/item?id=51053147",
     "discussion": "https://news.ycombinator.com/item?id=51053147",
     "points": 655,
-    "comments": 956,
+    "comments": 958,
     "created": "2026-12-25T19:53:20Z"
-  },
-  {
-    "slug": "hn-51020354",
-    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-    "url": "https://news.ycombinator.com/item?id=51020354",
-    "discussion": "https://news.ycombinator.com/item?id=51020354",
-    "points": 541,
-    "comments": 444,
-    "created": "2026-12-23T08:57:45Z"
   },
   {
     "slug": "hn-51028704",
     "title": "Ask HN: Books where one page holds what took you years to learn?",
     "url": "https://news.ycombinator.com/item?id=51028704",
     "discussion": "https://news.ycombinator.com/item?id=51028704",
-    "points": 467,
+    "points": 468,
     "comments": 411,
     "created": "2026-12-23T20:49:18Z"
   },
@@ -45,21 +36,12 @@
     "created": "2026-12-23T14:42:01Z"
   },
   {
-    "slug": "hn-51022963",
-    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-    "url": "https://github.com/erfanzar/inferrex",
-    "discussion": "https://news.ycombinator.com/item?id=51022963",
-    "points": 338,
-    "comments": 109,
-    "created": "2026-12-23T13:43:24Z"
-  },
-  {
     "slug": "hn-51092820",
     "title": "Tell HN: I am still not convinced",
     "url": "https://news.ycombinator.com/item?id=51092820",
     "discussion": "https://news.ycombinator.com/item?id=51092820",
-    "points": 302,
-    "comments": 263,
+    "points": 307,
+    "comments": 267,
     "created": "2026-12-28T19:28:44Z"
   },
   {
@@ -81,11 +63,20 @@
     "created": "2026-12-26T06:21:09Z"
   },
   {
+    "slug": "hn-51102137",
+    "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+    "url": "https://github.com/colombo-77/trapman",
+    "discussion": "https://news.ycombinator.com/item?id=51102137",
+    "points": 147,
+    "comments": 38,
+    "created": "2026-12-29T11:30:35Z"
+  },
+  {
     "slug": "hn-51093891",
     "title": "Regulators blamed brain injuries related to Six Flags' roller coaster on riders",
     "url": "https://lamaterial.com/p/x2-six-flags-investigation",
     "discussion": "https://news.ycombinator.com/item?id=51093891",
-    "points": 134,
+    "points": 136,
     "comments": 36,
     "created": "2026-12-28T20:39:24Z"
   },
@@ -99,13 +90,22 @@
     "created": "2026-12-28T18:39:27Z"
   },
   {
-    "slug": "hn-51102137",
-    "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-    "url": "https://github.com/colombo-77/trapman",
-    "discussion": "https://news.ycombinator.com/item?id=51102137",
-    "points": 86,
-    "comments": 11,
-    "created": "2026-12-29T11:30:35Z"
+    "slug": "hn-51103021",
+    "title": "Ask HN: Why Build a Software Factory?",
+    "url": "https://news.ycombinator.com/item?id=51103021",
+    "discussion": "https://news.ycombinator.com/item?id=51103021",
+    "points": 88,
+    "comments": 111,
+    "created": "2026-12-29T13:01:28Z"
+  },
+  {
+    "slug": "hn-51104172",
+    "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
+    "url": "https://news.ycombinator.com/item?id=51104172",
+    "discussion": "https://news.ycombinator.com/item?id=51104172",
+    "points": 83,
+    "comments": 69,
+    "created": "2026-12-29T14:28:09Z"
   },
   {
     "slug": "hn-51050198",
@@ -115,24 +115,6 @@
     "points": 76,
     "comments": 14,
     "created": "2026-12-25T14:59:14Z"
-  },
-  {
-    "slug": "hn-51103021",
-    "title": "Ask HN: Why Build a Software Factory?",
-    "url": "https://news.ycombinator.com/item?id=51103021",
-    "discussion": "https://news.ycombinator.com/item?id=51103021",
-    "points": 75,
-    "comments": 97,
-    "created": "2026-12-29T13:01:28Z"
-  },
-  {
-    "slug": "hn-51104172",
-    "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
-    "url": "https://news.ycombinator.com/item?id=51104172",
-    "discussion": "https://news.ycombinator.com/item?id=51104172",
-    "points": 73,
-    "comments": 64,
-    "created": "2026-12-29T14:28:09Z"
   },
   {
     "slug": "hn-51031019",

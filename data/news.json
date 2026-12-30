@@ -1,20 +1,11 @@
 [
   {
-    "slug": "hn-51016411",
-    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-    "url": "https://news.ycombinator.com/item?id=51016411",
-    "discussion": "https://news.ycombinator.com/item?id=51016411",
-    "points": 841,
-    "comments": 116,
-    "created": "2026-12-23T00:28:03Z"
-  },
-  {
     "slug": "hn-51053147",
     "title": "Ask HN: What fiction books have you been reading in 2026?",
     "url": "https://news.ycombinator.com/item?id=51053147",
     "discussion": "https://news.ycombinator.com/item?id=51053147",
-    "points": 653,
-    "comments": 955,
+    "points": 655,
+    "comments": 956,
     "created": "2026-12-25T19:53:20Z"
   },
   {
@@ -40,7 +31,7 @@
     "title": "Ask HN: What is with the whole stop reading code posts?",
     "url": "https://news.ycombinator.com/item?id=51063238",
     "discussion": "https://news.ycombinator.com/item?id=51063238",
-    "points": 360,
+    "points": 361,
     "comments": 335,
     "created": "2026-12-26T16:42:17Z"
   },
@@ -67,8 +58,8 @@
     "title": "Tell HN: I am still not convinced",
     "url": "https://news.ycombinator.com/item?id=51092820",
     "discussion": "https://news.ycombinator.com/item?id=51092820",
-    "points": 301,
-    "comments": 259,
+    "points": 302,
+    "comments": 263,
     "created": "2026-12-28T19:28:44Z"
   },
   {
@@ -95,7 +86,7 @@
     "url": "https://lamaterial.com/p/x2-six-flags-investigation",
     "discussion": "https://news.ycombinator.com/item?id=51093891",
     "points": 134,
-    "comments": 35,
+    "comments": 36,
     "created": "2026-12-28T20:39:24Z"
   },
   {
@@ -103,18 +94,18 @@
     "title": "Why is everyone excited to be unemployed?",
     "url": "https://foal.neocities.org/post/llm_programming",
     "discussion": "https://news.ycombinator.com/item?id=51092087",
-    "points": 98,
-    "comments": 106,
+    "points": 102,
+    "comments": 107,
     "created": "2026-12-28T18:39:27Z"
   },
   {
-    "slug": "hn-51017485",
-    "title": "Ask HN: AI Labs, are there adults in the room?",
-    "url": "https://news.ycombinator.com/item?id=51017485",
-    "discussion": "https://news.ycombinator.com/item?id=51017485",
-    "points": 87,
-    "comments": 140,
-    "created": "2026-12-23T02:26:06Z"
+    "slug": "hn-51102137",
+    "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+    "url": "https://github.com/colombo-77/trapman",
+    "discussion": "https://news.ycombinator.com/item?id=51102137",
+    "points": 86,
+    "comments": 11,
+    "created": "2026-12-29T11:30:35Z"
   },
   {
     "slug": "hn-51050198",
@@ -124,6 +115,24 @@
     "points": 76,
     "comments": 14,
     "created": "2026-12-25T14:59:14Z"
+  },
+  {
+    "slug": "hn-51103021",
+    "title": "Ask HN: Why Build a Software Factory?",
+    "url": "https://news.ycombinator.com/item?id=51103021",
+    "discussion": "https://news.ycombinator.com/item?id=51103021",
+    "points": 75,
+    "comments": 97,
+    "created": "2026-12-29T13:01:28Z"
+  },
+  {
+    "slug": "hn-51104172",
+    "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
+    "url": "https://news.ycombinator.com/item?id=51104172",
+    "discussion": "https://news.ycombinator.com/item?id=51104172",
+    "points": 73,
+    "comments": 64,
+    "created": "2026-12-29T14:28:09Z"
   },
   {
     "slug": "hn-51031019",
@@ -142,24 +151,6 @@
     "points": 66,
     "comments": 43,
     "created": "2026-12-28T16:29:37Z"
-  },
-  {
-    "slug": "hn-51104172",
-    "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
-    "url": "https://news.ycombinator.com/item?id=51104172",
-    "discussion": "https://news.ycombinator.com/item?id=51104172",
-    "points": 64,
-    "comments": 59,
-    "created": "2026-12-29T14:28:09Z"
-  },
-  {
-    "slug": "hn-51103021",
-    "title": "Ask HN: Why Build a Software Factory?",
-    "url": "https://news.ycombinator.com/item?id=51103021",
-    "discussion": "https://news.ycombinator.com/item?id=51103021",
-    "points": 61,
-    "comments": 90,
-    "created": "2026-12-29T13:01:28Z"
   },
   {
     "slug": "hn-51073954",

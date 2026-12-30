@@ -5,17 +5,17 @@
     "url": "https://news.ycombinator.com/item?id=51053147",
     "discussion": "https://news.ycombinator.com/item?id=51053147",
     "points": 655,
-    "comments": 958,
+    "comments": 959,
     "created": "2026-12-25T19:53:20Z"
   },
   {
-    "slug": "hn-51028704",
-    "title": "Ask HN: Books where one page holds what took you years to learn?",
-    "url": "https://news.ycombinator.com/item?id=51028704",
-    "discussion": "https://news.ycombinator.com/item?id=51028704",
-    "points": 468,
-    "comments": 411,
-    "created": "2026-12-23T20:49:18Z"
+    "slug": "hn-51120884",
+    "title": "How LLMs work, an intuitive and visual guide",
+    "url": "https://www.jonathanlhuang.com/llms/",
+    "discussion": "https://news.ycombinator.com/item?id=51120884",
+    "points": 445,
+    "comments": 89,
+    "created": "2026-12-30T16:38:29Z"
   },
   {
     "slug": "hn-51063238",
@@ -27,21 +27,12 @@
     "created": "2026-12-26T16:42:17Z"
   },
   {
-    "slug": "hn-51023701",
-    "title": "GLM-5.4 Weights Released",
-    "url": "https://huggingface.co/zai-org/GLM-5.4",
-    "discussion": "https://news.ycombinator.com/item?id=51023701",
-    "points": 353,
-    "comments": 71,
-    "created": "2026-12-23T14:42:01Z"
-  },
-  {
     "slug": "hn-51092820",
     "title": "Tell HN: I am still not convinced",
     "url": "https://news.ycombinator.com/item?id=51092820",
     "discussion": "https://news.ycombinator.com/item?id=51092820",
-    "points": 307,
-    "comments": 267,
+    "points": 308,
+    "comments": 268,
     "created": "2026-12-28T19:28:44Z"
   },
   {
@@ -67,8 +58,8 @@
     "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
     "url": "https://github.com/colombo-77/trapman",
     "discussion": "https://news.ycombinator.com/item?id=51102137",
-    "points": 147,
-    "comments": 38,
+    "points": 181,
+    "comments": 47,
     "created": "2026-12-29T11:30:35Z"
   },
   {
@@ -76,7 +67,7 @@
     "title": "Regulators blamed brain injuries related to Six Flags' roller coaster on riders",
     "url": "https://lamaterial.com/p/x2-six-flags-investigation",
     "discussion": "https://news.ycombinator.com/item?id=51093891",
-    "points": 136,
+    "points": 138,
     "comments": 36,
     "created": "2026-12-28T20:39:24Z"
   },
@@ -85,8 +76,8 @@
     "title": "Why is everyone excited to be unemployed?",
     "url": "https://foal.neocities.org/post/llm_programming",
     "discussion": "https://news.ycombinator.com/item?id=51092087",
-    "points": 102,
-    "comments": 107,
+    "points": 106,
+    "comments": 108,
     "created": "2026-12-28T18:39:27Z"
   },
   {
@@ -94,8 +85,8 @@
     "title": "Ask HN: Why Build a Software Factory?",
     "url": "https://news.ycombinator.com/item?id=51103021",
     "discussion": "https://news.ycombinator.com/item?id=51103021",
-    "points": 88,
-    "comments": 111,
+    "points": 96,
+    "comments": 116,
     "created": "2026-12-29T13:01:28Z"
   },
   {
@@ -103,8 +94,8 @@
     "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
     "url": "https://news.ycombinator.com/item?id=51104172",
     "discussion": "https://news.ycombinator.com/item?id=51104172",
-    "points": 83,
-    "comments": 69,
+    "points": 87,
+    "comments": 73,
     "created": "2026-12-29T14:28:09Z"
   },
   {
@@ -117,6 +108,15 @@
     "created": "2026-12-25T14:59:14Z"
   },
   {
+    "slug": "hn-51089986",
+    "title": "Doomerism is more exhausting than AI",
+    "url": "https://news.ycombinator.com/item?id=51089986",
+    "discussion": "https://news.ycombinator.com/item?id=51089986",
+    "points": 67,
+    "comments": 43,
+    "created": "2026-12-28T16:29:37Z"
+  },
+  {
     "slug": "hn-51031019",
     "title": "A surgery could help prosthetics feel like a natural extension of the body",
     "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
@@ -124,15 +124,6 @@
     "points": 67,
     "comments": 7,
     "created": "2026-12-24T00:09:53Z"
-  },
-  {
-    "slug": "hn-51089986",
-    "title": "Doomerism is more exhausting than AI",
-    "url": "https://news.ycombinator.com/item?id=51089986",
-    "discussion": "https://news.ycombinator.com/item?id=51089986",
-    "points": 66,
-    "comments": 43,
-    "created": "2026-12-28T16:29:37Z"
   },
   {
     "slug": "hn-51073954",

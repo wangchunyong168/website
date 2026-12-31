@@ -1,348 +1,348 @@
 [
   {
-    "slug": "arxiv-2612-48927v1",
-    "title": "AI Agents Replacing Human Players: Application in Game Balancing",
-    "url": "http://arxiv.org/abs/2612.48927v1",
-    "summary": "Testing a game's difficulty with human players is slow and must be repeated after each change. We investigate whether an artificial agent can stand in for a human player when balancing a game. We build one small agent that plays any game exposed through a simple adapter and apply",
+    "slug": "arxiv-2612-49157v1",
+    "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+    "url": "http://arxiv.org/abs/2612.49157v1",
+    "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spati",
     "authors": [
-      "Carlos J. Costa",
-      "Manuela Aparicio",
-      "Joao Tiago Aparicio"
+      "Xuchuan Chen",
+      "Zekun Qi",
+      "Yintianrun Zhang"
     ],
-    "created": "2026-12-30T17:30:49Z"
+    "created": "2026-12-30T18:59:49Z"
   },
   {
-    "slug": "arxiv-2612-48925v1",
-    "title": "Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts",
-    "url": "http://arxiv.org/abs/2612.48925v1",
-    "summary": "Long-horizon LLM agents continually accumulate interaction history, but active context is finite: to continue operating, agents must decide what information to retain as context is compacted, before knowing what future tasks will need. We study this decision as bounded online sem",
+    "slug": "arxiv-2612-49156v1",
+    "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+    "url": "http://arxiv.org/abs/2612.49156v1",
+    "summary": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subjec",
     "authors": [
-      "William Watson",
-      "Nicole Cho"
+      "Mu Nan",
+      "Changmin Chen",
+      "Chenghan Xie"
     ],
-    "created": "2026-12-30T17:30:08Z"
+    "created": "2026-12-30T18:59:37Z"
   },
   {
-    "slug": "arxiv-2612-48917v1",
-    "title": "SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala",
-    "url": "http://arxiv.org/abs/2612.48917v1",
-    "summary": "Safety alignment of large language models (LLMs) is evaluated mainly in English, and its transfer to low-resource languages remains poorly measured. Sinhala is written in its native script and in romanized form, and no benchmark has tested refusal of standard harmful requests in ",
+    "slug": "arxiv-2612-49152v1",
+    "title": "Threat Protection Configuration for AI-Assisted Programming",
+    "url": "http://arxiv.org/abs/2612.49152v1",
+    "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with",
     "authors": [
-      "K. M. S. S. Kumarasingha",
-      "W. B. S. Sameepa",
-      "B. C. Palliyaguru"
+      "Chao Zhang",
+      "Abe Davis"
     ],
-    "created": "2026-12-30T17:26:34Z"
+    "created": "2026-12-30T18:58:26Z"
   },
   {
-    "slug": "arxiv-2612-48915v1",
-    "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
-    "url": "http://arxiv.org/abs/2612.48915v1",
-    "summary": "When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in this group, the original harnesses achieve a mean pass rate of 31.9% over six new t",
+    "slug": "arxiv-2612-49149v1",
+    "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
+    "url": "http://arxiv.org/abs/2612.49149v1",
+    "summary": "We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned feature planes (mipmaps) that preserve spatial locality. Adapted",
     "authors": [
-      "Yan Zhan",
-      "Ziteng Feng",
-      "Yuxiang Xie"
+      "Azeez Abdikarim",
+      "Simon Matern",
+      "Olaf Hellwich"
     ],
-    "created": "2026-12-30T17:25:50Z"
+    "created": "2026-12-30T18:58:13Z"
   },
   {
-    "slug": "arxiv-2612-48898v1",
-    "title": "PAMPA: Photos And Multilingual Polygon Annotations",
-    "url": "http://arxiv.org/abs/2612.48898v1",
-    "summary": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from either captions of very high resolution imagery or land cover maps, limiting their ",
+    "slug": "arxiv-2612-49148v1",
+    "title": "Steering and certified editing with nearest prototypes",
+    "url": "http://arxiv.org/abs/2612.49148v1",
+    "summary": "Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called prototypes. To edit a fact, we store points for its subject and a vector that bring",
     "authors": [
-      "Noé Y. Flandre",
-      "Ananthu Aniraj",
-      "Roberto Interdonato"
+      "Akshay Balsubramani"
     ],
-    "created": "2026-12-30T17:15:18Z"
+    "created": "2026-12-30T18:58:07Z"
   },
   {
-    "slug": "arxiv-2612-48894v1",
-    "title": "PaperGlass: Separating Adjudication from Serialization in Agentic Scientific Document Reconstruction",
-    "url": "http://arxiv.org/abs/2612.48894v1",
-    "summary": "Structured reconstruction of born-digital scientific documents requires semantic judgment over reading order, tables, equations, and citations, even though most target content already resides in the source. Asking multimodal language models to jointly perform adjudication and ver",
+    "slug": "arxiv-2612-49145v1",
+    "title": "Loocas: a skillful small looped neural network for global weather forecasting",
+    "url": "http://arxiv.org/abs/2612.49145v1",
+    "summary": "A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of ",
     "authors": [
-      "Tangtangfang Fang"
+      "Zhanxiang Hua",
+      "Chengqian Ma"
     ],
-    "created": "2026-12-30T17:14:03Z"
+    "created": "2026-12-30T18:57:17Z"
   },
   {
-    "slug": "arxiv-2612-48892v1",
-    "title": "City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction",
-    "url": "http://arxiv.org/abs/2612.48892v1",
-    "summary": "High-fidelity, simulation-ready city-scale 3D mesh reconstruction from multi-view RGB images remains an open challenge due to the scale and geometric complexity of recovering fine-grained urban surfaces solely from 2D image cues. Existing scalable approaches typically adopt hiera",
+    "slug": "arxiv-2612-49141v1",
+    "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+    "url": "http://arxiv.org/abs/2612.49141v1",
+    "summary": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian S",
     "authors": [
-      "Sourav Ghosh",
-      "Sayan Paul",
-      "Soumyadip Maity"
+      "Jhojan Asdrubal Orozco Mompotes",
+      "Andres Felipe Muñoz Prado",
+      "Daniela Andrea Diaz Medina"
     ],
-    "created": "2026-12-30T17:12:33Z"
+    "created": "2026-12-30T18:57:00Z"
   },
   {
-    "slug": "arxiv-2612-48891v1",
-    "title": "Optimistic Multiplicative Weights in Zero-Sum Games: Linear Convergence and Sharp Optimism Thresholds",
-    "url": "http://arxiv.org/abs/2612.48891v1",
-    "summary": "Optimistic Multiplicative Weights Update (OMWU) is a fundamental algorithm for learning in two-player zero-sum games. Prior work established linear last-iterate convergence under uniqueness of the Nash equilibrium (Wei et al., 2021) and asymptotic convergence without uniqueness (",
+    "slug": "arxiv-2612-49125v1",
+    "title": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs",
+    "url": "http://arxiv.org/abs/2612.49125v1",
+    "summary": "Changing a few pixels can be enough to flip an image classifier's prediction. Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{12}$ sets of pixels to rule out. FocusBranch tackles this problem by branch-and-bo",
     "authors": [
-      "Michael Sullins"
+      "Renwei Deng",
+      "Yang He",
+      "Linyi Li"
     ],
-    "created": "2026-12-30T17:12:29Z"
+    "created": "2026-12-30T18:52:48Z"
   },
   {
-    "slug": "arxiv-2612-48890v1",
-    "title": "HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics",
-    "url": "http://arxiv.org/abs/2612.48890v1",
-    "summary": "Self-supervised pretraining on unlabelled jets promises a single encoder for many collider tasks, trained without simulated labels. Joint-embedding predictive architectures (JEPAs) predict the representations of hidden particles from visible ones; because the targets come from th",
+    "slug": "arxiv-2612-49124v1",
+    "title": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
+    "url": "http://arxiv.org/abs/2612.49124v1",
+    "summary": "We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\\varepsilon_i$-differential privacy. For Gaussian mean testing, each center sums bound",
     "authors": [
-      "Cyrin Neeraj",
-      "Jai Bardhan",
-      "Abhiram Tilak"
+      "M. Amin Rahimian",
+      "Marios Papachristou",
+      "Yuxin Liu"
     ],
-    "created": "2026-12-30T17:12:17Z"
+    "created": "2026-12-30T18:52:35Z"
   },
   {
-    "slug": "arxiv-2612-48887v1",
-    "title": "What Must an Agent Remember to Undo Its Work?",
-    "url": "http://arxiv.org/abs/2612.48887v1",
-    "summary": "An agent can execute every edit correctly and still lack the information to undo one. A formula and a fixed number can display the same value until an earlier change is reversed. For each edit, the agent records which operations fit the observed change and any additional examples",
+    "slug": "arxiv-2612-49123v1",
+    "title": "An Optimal Memory Lower Bound for Learning Parity with Noise",
+    "url": "http://arxiv.org/abs/2612.49123v1",
+    "summary": "In the parity learning problem, an unknown vector $x\\in\\mathbb{F}_2^n$ is to be recovered from a stream of random linear equations in $x$. In a seminal paper, Raz (FOCS 2016) proved that every learner requires $Ω(n^2)$ bits of memory or $2^{Ω(n)}$ equations. Garg, Kothari, Liu, a",
     "authors": [
-      "Tianyi Huang",
-      "Christopher Gao",
-      "Suri Li"
+      "Alexander A. Sherstov",
+      "Andrey A. Storozhenko"
     ],
-    "created": "2026-12-30T17:10:46Z"
+    "created": "2026-12-30T18:52:30Z"
   },
   {
-    "slug": "arxiv-2612-48888v1",
-    "title": "Reproducing Three Knowledge Tracing Models",
-    "url": "http://arxiv.org/abs/2612.48888v1",
-    "summary": "Offline AUC is informative only if a model cannot see the answer that it is asked to predict. We rerun three recent knowledge tracing (KT) models from released code, KeenKT, FINER and DenoiseKT, with sparseKT and AT-DKT as anchors from IR venues, and trace three routes by which a",
+    "slug": "arxiv-2612-49119v1",
+    "title": "GraphSim: A Library for GNN-based Rigid-Body Physics Prediction",
+    "url": "http://arxiv.org/abs/2612.49119v1",
+    "summary": "Graph neural network (GNN) simulators predict the motion of rigid objects in contact by encoding a scene as a graph of interacting mesh or object nodes and processing it with message passing. This encode-process-decode pipeline is shared by several published methods, but only as ",
     "authors": [
-      "Haiwei Yu"
+      "Zongyao Yi",
+      "Joachim Hertzberg",
+      "Martin Atzmueller"
     ],
-    "created": "2026-12-30T17:10:46Z"
+    "created": "2026-12-30T18:51:43Z"
   },
   {
-    "slug": "arxiv-2612-48879v1",
-    "title": "HE-FastSAC: Heterogeneous Training Objectives for Massively Parallel Off-Policy Reinforcement Learning",
-    "url": "http://arxiv.org/abs/2612.48879v1",
-    "summary": "Off-policy reinforcement learning has recently emerged as an alternative to on-policy methods on massively parallel simulators, since reusing replay-buffer data improves sample efficiency. Current recipes in this regime optimize actor and critic under a single training objective,",
+    "slug": "arxiv-2612-49114v1",
+    "title": "QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning",
+    "url": "http://arxiv.org/abs/2612.49114v1",
+    "summary": "A single policy that tracks more than 100,000 humanoid motions can now be trained within minutes on a single GPU. Most existing methods do so by backpropagating through a learned world model or a differentiable simulator. In this report, we show that model-free off-policy reinfor",
     "authors": [
       "Thomas Bi",
       "Carmelo Sferrazza",
       "Raffaello D'Andrea"
     ],
-    "created": "2026-12-30T17:05:50Z"
+    "created": "2026-12-30T18:50:47Z"
   },
   {
-    "slug": "arxiv-2612-48867v1",
-    "title": "A Collaborative Platform for AI-Based Tourism Intelligence",
-    "url": "http://arxiv.org/abs/2612.48867v1",
-    "summary": "In this paper we present Review-based Understanding &amp; Mining of Online Reputation (RUMOR), a collaborative platform for tourism intelligence based on generative and symbolic artificial intelligence (AI). We use generative language models to extract from online reviews informa",
+    "slug": "arxiv-2612-49111v1",
+    "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
+    "url": "http://arxiv.org/abs/2612.49111v1",
+    "summary": "Looped language models scale test-time computation by repeatedly applying a block of transformer layers. Despite weight sharing across loops, we find that a model can recall seemingly forgotten facts by running for fewer or more loops. On TOFU, negative preference optimization (N",
     "authors": [
-      "Luca Pulina",
-      "Maria Veronica Camerada"
+      "Tongyao Zhu",
+      "Wai Hong Teh",
+      "Timothy Baldwin"
     ],
-    "created": "2026-12-30T16:59:43Z"
+    "created": "2026-12-30T18:50:05Z"
   },
   {
-    "slug": "arxiv-2612-48866v1",
-    "title": "ArtEmotion-28: A 28-Language Benchmark for Culture-Dependent Emotion in Vision and Language",
-    "url": "http://arxiv.org/abs/2612.48866v1",
-    "summary": "Vision-language systems for emotion are typically built and evaluated on the assumption that an image evokes the same feelings in every culture. However, the same painting can be received positively by all of its English annotators and by none of its Swahili ones, so models train",
+    "slug": "arxiv-2612-49109v1",
+    "title": "Learning When to Forget at Long Contexts",
+    "url": "http://arxiv.org/abs/2612.49109v1",
+    "summary": "Decay-based position encodings such as ALiBi and FoX favor nearby tokens by down-weighting distant ones. This recency bias aids language modeling and extrapolation beyond the training length, where rotation-based encodings such as RoPE fail. However, this bias also makes the mode",
     "authors": [
-      "Ibrahim Said Ahmad",
-      "Youssef Mohamed",
-      "Idris Abdulmumin"
+      "Jatin Prakash",
+      "Aviv Bick",
+      "Luke McDermott"
     ],
-    "created": "2026-12-30T16:59:19Z"
+    "created": "2026-12-30T18:49:49Z"
   },
   {
-    "slug": "arxiv-2612-48861v1",
-    "title": "Information-based feature unlearning: A quantum-inspired perspective on trustworthy AI",
-    "url": "http://arxiv.org/abs/2612.48861v1",
-    "summary": "Machine learning systems increasingly influence high-impact decisions where accuracy alone is insufficient. To be trustworthy, AI requires transparency, bias control, and auditable evidence about learned decision mechanisms. We introduce Tensor Networks (TNs) as an information-ba",
+    "slug": "arxiv-2612-49105v1",
+    "title": "When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing",
+    "url": "http://arxiv.org/abs/2612.49105v1",
+    "summary": "Top-1 mixture-of-experts routers are commonly regularized by the Switch auxiliary loss $L_{\\rm sw}=N\\sum_i f_iP_i$, which couples hard expert frequencies $f$ with mean soft routing probabilities $P$. It is widely believed that the loss attains its minimum value of 1 under uniform",
     "authors": [
-      "Maximilian R. Scharf",
-      "Marco Trenti",
-      "Timo Felser"
+      "Kehan Liu",
+      "Zhaoyun Chen",
+      "Jingxi Wu"
     ],
-    "created": "2026-12-30T16:58:11Z"
+    "created": "2026-12-30T18:47:31Z"
   },
   {
-    "slug": "arxiv-2612-48856v1",
-    "title": "FidOpt: A frictionless research exchange for biomedical imaging",
-    "url": "http://arxiv.org/abs/2612.48856v1",
-    "summary": "To compare a new method with the state of the art in biomedical image analysis, researchers gather datasets, write a unique preprocessing pipeline, pick splits, reimplement metrics and generate baselines. Every paper does this again, and a little differently: of the 111 papers on",
+    "slug": "arxiv-2612-49103v1",
+    "title": "Multiscale Label Manifolds for Label Distribution Learning",
+    "url": "http://arxiv.org/abs/2612.49103v1",
+    "summary": "Label correlations are widely exploited in label distribution learning (LDL), yet the relationship between two labels can shift or even invert between broad sample groups and finer subgroups. Standard label manifolds fitted to raw label distributions cannot separate these pattern",
     "authors": [
-      "Valentin Boussot",
-      "Matthew McCormick"
+      "Chuyi Dai",
+      "Suping Xu",
+      "Minglei Yuan"
     ],
-    "created": "2026-12-30T16:56:35Z"
+    "created": "2026-12-30T18:47:21Z"
   },
   {
-    "slug": "arxiv-2612-48839v1",
-    "title": "InvariKV: A Fast, Bit-Reproducible Inference System for Long Reasoning Chains",
-    "url": "http://arxiv.org/abs/2612.48839v1",
-    "summary": "Serving engines now offer reproducible inference: a request and seed give the same output at any load. It matters most on long reasoning chains, where load alone moves a 4B model's AIME score in vLLM between 38 and 47 of 60, but it costs speed: there vLLM's and SGLang's reproduci",
+    "slug": "arxiv-2612-49102v1",
+    "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+    "url": "http://arxiv.org/abs/2612.49102v1",
+    "summary": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclea",
     "authors": [
-      "Shankai Chen",
-      "Jun Ouyang",
-      "Zixiao Jin"
+      "Weibo Li",
+      "Xiyang Hu"
     ],
-    "created": "2026-12-30T16:48:42Z"
+    "created": "2026-12-30T18:47:00Z"
   },
   {
-    "slug": "arxiv-2612-48837v1",
-    "title": "Between Randomness and Meaning - Random projections are better than Self-Supervised Pretraining more often than you think",
-    "url": "http://arxiv.org/abs/2612.48837v1",
-    "summary": "We demonstrate that randomly initialized encoders can outperform self-supervised pretrained models across five data domains, spanning vision, language, tabular data, time series, and event sequences. The extent to which self-supervised learning (SSL) improves downstream performan",
+    "slug": "arxiv-2612-49090v1",
+    "title": "Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results",
+    "url": "http://arxiv.org/abs/2612.49090v1",
+    "summary": "Language models are increasingly used to check scientific papers. When a model reports that it has checked a results table and found nothing wrong, how much is that worth? We test 14 current models on 240 fabricated and 120 genuine results tables. In each fabricated table we plan",
     "authors": [
-      "Arina Bazukina",
-      "Shirokikh Polina",
-      "Georgy Mamarin"
+      "Zhen Yang"
     ],
-    "created": "2026-12-30T16:47:57Z"
+    "created": "2026-12-30T18:43:50Z"
   },
   {
-    "slug": "arxiv-2612-48826v1",
-    "title": "Beyond Prompt Activations: Steering Language Models with Completion Trajectories",
-    "url": "http://arxiv.org/abs/2612.48826v1",
-    "summary": "Supervised activation steering controls a language model post hoc by adding to its hidden states a concept direction learned from labeled training data. While standard methods learn from input prompts labeled by whether they invoke the concept, we study learning directions from m",
+    "slug": "arxiv-2612-49087v1",
+    "title": "Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion",
+    "url": "http://arxiv.org/abs/2612.49087v1",
+    "summary": "In a linear structural causal model, every directed edge carries a direct causal effect, and confounding is modeled by correlated error terms (bidirected edges). An effect is generically identifiable if, for almost all parameter values, it can be recovered from the covariances of",
     "authors": [
-      "Zimeng Wang",
-      "Christos Thrampoulidis"
+      "Benito van der Zander"
     ],
-    "created": "2026-12-30T16:44:22Z"
+    "created": "2026-12-30T18:43:21Z"
   },
   {
-    "slug": "arxiv-2612-48821v1",
-    "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
-    "url": "http://arxiv.org/abs/2612.48821v1",
-    "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared fro",
+    "slug": "arxiv-2612-49083v1",
+    "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+    "url": "http://arxiv.org/abs/2612.49083v1",
+    "summary": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such a",
     "authors": [
-      "Yuhan Guo",
-      "Pengfei Wang",
-      "Qiankun Shi"
+      "Anikait Singh",
+      "Chelsea Finn",
+      "Aviral Kumar"
     ],
-    "created": "2026-12-30T16:41:39Z"
+    "created": "2026-12-30T18:41:28Z"
   },
   {
-    "slug": "arxiv-2612-48820v1",
-    "title": "FrontierScholar: Mapping Scientific Progress to Navigate Research Frontiers",
-    "url": "http://arxiv.org/abs/2612.48820v1",
-    "summary": "Scientific discovery depends on high-quality ideation targeting open knowledge gaps. Yet as literature expands, conventional search over unstructured collections narrows exploration, especially for AI research agents that must repeatedly synthesize fragmented sources within finit",
+    "slug": "arxiv-2612-49068v1",
+    "title": "CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models",
+    "url": "http://arxiv.org/abs/2612.49068v1",
+    "summary": "Continuous diffusion and flow language models (CDLMs) achieve strong reasoning, coding, and instruction-following performance through iterative bidirectional refinement. However, in blockwise generation, waiting for each block to finish all $T$ refinement steps before starting th",
     "authors": [
-      "Angqing Jiang",
-      "Jianlyu Chen",
-      "Changxiong Liu"
+      "Keyi Li",
+      "Ziao Xiao",
+      "Yufei Ma"
     ],
-    "created": "2026-12-30T16:40:34Z"
+    "created": "2026-12-30T18:37:51Z"
   },
   {
-    "slug": "arxiv-2612-48813v1",
-    "title": "SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data",
-    "url": "http://arxiv.org/abs/2612.48813v1",
-    "summary": "Tamil is an official language in Sri Lanka, Singapore and Tamil Nadu, India, but most Tamil resources are built from Indian text, and large corpora give both Sri Lankan and Indian Tamil one language code. We call this the Indian-Tamil default. To measure it, we present SLTC, a co",
+    "slug": "arxiv-2612-49062v1",
+    "title": "Concept Trajectories for Auditing Undesirable Behavior in Long-Form Generation",
+    "url": "http://arxiv.org/abs/2612.49062v1",
+    "summary": "Large language models (LLMs) can exhibit undesirable behaviors during long-form generation, yet it remains difficult to audit how behavior-associated signals unfold over the response. Most existing evaluations for undesirable behavior operate at the output level and provide limit",
     "authors": [
-      "Luxshan Thavarasa",
-      "Krishnakumar Lainitha",
-      "Sivasuthan Sukumar"
+      "Xuemin Yu",
+      "Ankur Garg",
+      "A. B. Siddique"
     ],
-    "created": "2026-12-30T16:38:46Z"
+    "created": "2026-12-30T18:36:41Z"
   },
   {
-    "slug": "arxiv-2612-48809v1",
-    "title": "Can the Confidence of a Small Model Be Trusted? Comparing Confidence Estimators for Closed-Book QA",
-    "url": "http://arxiv.org/abs/2612.48809v1",
-    "summary": "Small open language models are increasingly used on laptops and smartphones, where there is often no larger model or search engine to verify an answer, so knowing when to trust one is important. This study determines whether the confidence that a small model reports, or that can ",
+    "slug": "arxiv-2612-49058v1",
+    "title": "Executable Financial Reasoning in the FinReason Cup: Program Induction and Rule-Based Audit Verification",
+    "url": "http://arxiv.org/abs/2612.49058v1",
+    "summary": "Template-generated reasoning benchmarks can state in each question the calculation it expects. We present an executable-reasoning pipeline for such benchmarks that calls no language model at prediction time. It identifies each question's template from its number-masked text, indu",
     "authors": [
-      "Robert Williams"
+      "Aditi Patodiya"
     ],
-    "created": "2026-12-30T16:37:37Z"
+    "created": "2026-12-30T18:34:34Z"
   },
   {
-    "slug": "arxiv-2612-48807v1",
-    "title": "Listen Deep, Speak Fast: Folding Looped Language Models for Full-Duplex Spoken Dialogue",
-    "url": "http://arxiv.org/abs/2612.48807v1",
-    "summary": "Full-duplex spoken dialogue models enable natural, real-time interaction but still struggle with complex reasoning tasks. Looped language models offer a promising way to deepen latent reasoning through repeated computation over shared layers. However, applying them to real-time s",
+    "slug": "arxiv-2612-49054v1",
+    "title": "Learning with empirical measures: practical transformers with universality guarantees",
+    "url": "http://arxiv.org/abs/2612.49054v1",
+    "summary": "We propose the Quantile Transformer, a transformer-based architecture for learning with empirical measures. This architecture alleviates the computational burden of existing transformer layers for this task, which either require all-to-all particle interactions or rely on expensi",
     "authors": [
-      "Shuxin Zhuang",
-      "Wenpeng Zhang",
-      "Changyi Ma"
+      "Maria-Luiza Vladarean",
+      "Pouria Fatemi",
+      "Suvrit Sra"
     ],
-    "created": "2026-12-30T16:37:10Z"
+    "created": "2026-12-30T18:32:42Z"
   },
   {
-    "slug": "arxiv-2612-48804v1",
-    "title": "Language or Register? Disentangling Failures of LLM Toxicity Moderation in Tamil",
-    "url": "http://arxiv.org/abs/2612.48804v1",
-    "summary": "A content moderation model can fail in two distinct ways: overlooking harmful content in a low-resource language and falsely flagging harmless colloquial speech. Yet existing evaluations rarely disentangle language from register. We manually curate a parallel Tamil-English datase",
+    "slug": "arxiv-2612-49050v1",
+    "title": "How Many Answers Should We Retry: The Limits of Re-optimization after Conformal Calibration",
+    "url": "http://arxiv.org/abs/2612.49050v1",
+    "summary": "Language model services can retry difficult requests with a larger model. Because a retry can spoil a correct answer, the service must decide how far to proceed down a ranked list. Operators often compare spending caps and prices before committing, yet a risk guarantee for each s",
     "authors": [
-      "Mohana Ramnath",
-      "Srividhya Asuvathraman",
-      "Jyotiraditya Cheemakurthi"
+      "Beining Xu",
+      "Qiang Ma",
+      "Jiahao Yuan"
     ],
-    "created": "2026-12-30T16:36:16Z"
+    "created": "2026-12-30T18:30:47Z"
   },
   {
-    "slug": "arxiv-2612-48797v1",
-    "title": "Self-evolving AI agents acquire and transfer experimental know-how",
-    "url": "http://arxiv.org/abs/2612.48797v1",
-    "summary": "Scientific discovery hinges on scientific knowledge and on experimental know-how, the practical judgment that makes apparatus deliver a result. Know-how is largely tacit and travels with people, so it accumulates slowly and spreads poorly. Artificial-intelligence agents now run e",
+    "slug": "arxiv-2612-49047v1",
+    "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
+    "url": "http://arxiv.org/abs/2612.49047v1",
+    "summary": "Deep reinforcement learning produces strong game players that are hard to audit or repair, while hand-written rules are inspectable yet bounded by manual authoring complexity. We study Return to the Rules as an offline decision-optimization paradigm in program space: building on ",
     "authors": [
-      "Kailu Zhou",
-      "Abdur-Raheem Al-Hallak",
-      "Logan Sundaram"
+      "Chuyu Ma",
+      "Shangzhe Ning",
+      "Weiyu Ma"
     ],
-    "created": "2026-12-30T16:34:07Z"
+    "created": "2026-12-30T18:29:12Z"
   },
   {
-    "slug": "arxiv-2612-48787v1",
-    "title": "LoopEdit: Breaking Reasoning Loop Attractors via Single-Token Weight Editing",
-    "url": "http://arxiv.org/abs/2612.48787v1",
-    "summary": "Reasoning models post-trained with reinforcement learning rarely loop under $T=1.0$ sampling, yet frequently collapse into verbatim periodic repetition loops under greedy ($T=0$) or low-temperature decoding. Fixed-weight probes across three model scales show that these cycles are",
+    "slug": "arxiv-2612-49043v1",
+    "title": "AGAM: Alignment-Gated Momentum For Deep Learning Optimization",
+    "url": "http://arxiv.org/abs/2612.49043v1",
+    "summary": "Momentum-based optimizers underpin modern deep learning training, relying on accumulated past gradients to provide a reliable descent direction. In practice, however, changing local loss geometry and mini-batch noise routinely violate this assumption, causing an optimizer's propo",
     "authors": [
-      "Qihong Lin",
-      "Dong Xu",
-      "Huabing Yan"
+      "Omar AlSuwaidi",
+      "Mohamed AlHajri",
+      "Yusra Abdulrahman"
     ],
-    "created": "2026-12-30T16:27:54Z"
+    "created": "2026-12-30T18:25:05Z"
   },
   {
-    "slug": "arxiv-2612-48782v1",
-    "title": "Revisiting Laplacian Position Encodings for Node Classification with Graph Transformers",
-    "url": "http://arxiv.org/abs/2612.48782v1",
-    "summary": "Graph transformers have emerged as powerful tools for modeling complex graph-structured data, offering the ability to capture long-range dependencies beyond the graph adjacency. Yet their performance on node classification often lags behind message passing and spectral graph netw",
+    "slug": "arxiv-2612-49042v1",
+    "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+    "url": "http://arxiv.org/abs/2612.49042v1",
+    "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent ",
     "authors": [
-      "Vinam Arora",
-      "Divyansha Lachi",
-      "Shivashriganesh P. Mahato"
+      "Zihan Chen",
+      "Di Zhu",
+      "Zixuan Li"
     ],
-    "created": "2026-12-30T16:25:13Z"
+    "created": "2026-12-30T18:24:34Z"
   },
   {
-    "slug": "arxiv-2612-48781v1",
-    "title": "What machine learning learns about topological phases: gauge structure and principles of explainability",
-    "url": "http://arxiv.org/abs/2612.48781v1",
-    "summary": "Explanations of machine-learned classifiers are increasingly used to say what a model has learned about a physical system, but there is rarely a ground truth to check them against. We study a case where there is one. Decision trees trained on single real-space eigenvectors of Su-",
+    "slug": "arxiv-2612-49041v1",
+    "title": "Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget",
+    "url": "http://arxiv.org/abs/2612.49041v1",
+    "summary": "Routing is important in LLM-as-a-judge research because it combines models with different comparative strengths in a cost-effective manner. In practice, performance of such routers is often measured using interpretable classification metrics such as precision, recall, and F1 scor",
     "authors": [
-      "Nicolaus Linneu Holanda",
-      "Ivan Eugenio Cunha"
+      "Viet Vu",
+      "Lihua Lei",
+      "Zhenyu Zhao"
     ],
-    "created": "2026-12-30T16:25:04Z"
+    "created": "2026-12-30T18:24:22Z"
   },
   {
-    "slug": "arxiv-2612-48777v1",
-    "title": "Gaussian Process Covariances for the Prediction Error of Boosted Trees",
-    "url": "http://arxiv.org/abs/2612.48777v1",
-    "summary": "Gradient-boosted trees do not report how far a prediction may be from the regression function or how errors at different inputs are related. We model the error of a fitted boosted model as a Gaussian process whose mean is the boosted prediction, whose scale comes from held-out re",
+    "slug": "arxiv-2612-49038v1",
+    "title": "Depth Bounds for 1-Lipschitz Neural Networks",
+    "url": "http://arxiv.org/abs/2612.49038v1",
+    "summary": "Neural networks with spectral-norm-constrained weights provide certified radii. Under this constraint, ReLU networks and MaxMin networks are universal approximators of $1$-Lipschitz functions, but their minimum depth for a given error has not been determined. We prove that, if th",
     "authors": [
-      "Agus Sudjianto",
-      "Aijun Zhang"
+      "Yanliang Huang"
     ],
-    "created": "2026-12-30T16:23:32Z"
+    "created": "2026-12-30T18:24:09Z"
   }
 ]

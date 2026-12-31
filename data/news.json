@@ -4,8 +4,8 @@
     "title": "How LLMs work, an intuitive and visual guide",
     "url": "https://www.jonathanlhuang.com/llms/",
     "discussion": "https://news.ycombinator.com/item?id=51120884",
-    "points": 877,
-    "comments": 189,
+    "points": 1085,
+    "comments": 232,
     "created": "2026-12-30T16:38:29Z"
   },
   {
@@ -31,8 +31,8 @@
     "title": "Tell HN: I am still not convinced",
     "url": "https://news.ycombinator.com/item?id=51092820",
     "discussion": "https://news.ycombinator.com/item?id=51092820",
-    "points": 308,
-    "comments": 271,
+    "points": 310,
+    "comments": 272,
     "created": "2026-12-28T19:28:44Z"
   },
   {
@@ -58,8 +58,8 @@
     "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
     "url": "https://github.com/colombo-77/trapman",
     "discussion": "https://news.ycombinator.com/item?id=51102137",
-    "points": 191,
-    "comments": 52,
+    "points": 195,
+    "comments": 54,
     "created": "2026-12-29T11:30:35Z"
   },
   {
@@ -68,15 +68,24 @@
     "url": "https://lamaterial.com/p/x2-six-flags-investigation",
     "discussion": "https://news.ycombinator.com/item?id=51093891",
     "points": 138,
-    "comments": 37,
+    "comments": 38,
     "created": "2026-12-28T20:39:24Z"
+  },
+  {
+    "slug": "hn-51131263",
+    "title": "I just stole $960 from the lemmy.1095.me spambots",
+    "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+    "discussion": "https://news.ycombinator.com/item?id=51131263",
+    "points": 111,
+    "comments": 14,
+    "created": "2026-12-31T11:11:00Z"
   },
   {
     "slug": "hn-51092087",
     "title": "Why is everyone excited to be unemployed?",
     "url": "https://foal.neocities.org/post/llm_programming",
     "discussion": "https://news.ycombinator.com/item?id=51092087",
-    "points": 106,
+    "points": 107,
     "comments": 109,
     "created": "2026-12-28T18:39:27Z"
   },
@@ -86,7 +95,7 @@
     "url": "https://news.ycombinator.com/item?id=51103021",
     "discussion": "https://news.ycombinator.com/item?id=51103021",
     "points": 99,
-    "comments": 119,
+    "comments": 123,
     "created": "2026-12-29T13:01:28Z"
   },
   {
@@ -94,8 +103,8 @@
     "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
     "url": "https://news.ycombinator.com/item?id=51104172",
     "discussion": "https://news.ycombinator.com/item?id=51104172",
-    "points": 90,
-    "comments": 74,
+    "points": 91,
+    "comments": 75,
     "created": "2026-12-29T14:28:09Z"
   },
   {

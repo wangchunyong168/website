@@ -4,7 +4,7 @@
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-    "stars": 48589,
+    "stars": 48712,
     "language": "Python",
     "topics": [
       "ai-agent",
@@ -20,7 +20,7 @@
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
     "description": "Game-Anything: Play Games. Learn Anything",
-    "stars": 10256,
+    "stars": 10285,
     "language": "JavaScript",
     "topics": [
       "agentic-ai",
@@ -36,7 +36,7 @@
     "name": "51bodila/all-uncensored-ai",
     "url": "https://github.com/51bodila/all-uncensored-ai",
     "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-    "stars": 10075,
+    "stars": 10169,
     "language": "Python",
     "topics": [
       "abliterated",
@@ -52,7 +52,7 @@
     "name": "future-agi/omega",
     "url": "https://github.com/future-agi/omega",
     "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-    "stars": 8545,
+    "stars": 8624,
     "language": "TypeScript",
     "topics": [
       "agent-framework",
@@ -68,7 +68,7 @@
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
     "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
-    "stars": 5541,
+    "stars": 5677,
     "language": "Python",
     "topics": [
       "3d",
@@ -84,7 +84,7 @@
     "name": "DeadInternetStudios/wet-pixels",
     "url": "https://github.com/DeadInternetStudios/wet-pixels",
     "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
-    "stars": 4811,
+    "stars": 5149,
     "language": "Python",
     "topics": [
       "2d-graphics",
@@ -100,7 +100,7 @@
     "name": "NVlabs/nanolize",
     "url": "https://github.com/NVlabs/nanolize",
     "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
-    "stars": 4801,
+    "stars": 4845,
     "language": "Python",
     "topics": [
       "ai-agents",
@@ -116,7 +116,7 @@
     "name": "stencil-hq/tern",
     "url": "https://github.com/stencil-hq/tern",
     "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
-    "stars": 3677,
+    "stars": 3693,
     "language": "Rust",
     "topics": [
       "ai-agents",
@@ -132,7 +132,7 @@
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
     "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-    "stars": 3046,
+    "stars": 3061,
     "language": "Rust",
     "topics": [
       "ai",
@@ -148,7 +148,7 @@
     "name": "nexu-io/opentv",
     "url": "https://github.com/nexu-io/opentv",
     "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
-    "stars": 3004,
+    "stars": 3012,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -164,7 +164,7 @@
     "name": "pingdotgg/t3os",
     "url": "https://github.com/pingdotgg/t3os",
     "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
-    "stars": 2281,
+    "stars": 2350,
     "language": "Python",
     "topics": [
       "ai-agents",
@@ -180,7 +180,7 @@
     "name": "mirabase/mirabase",
     "url": "https://github.com/mirabase/mirabase",
     "description": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
-    "stars": 2264,
+    "stars": 2286,
     "language": "TypeScript",
     "topics": [
       "agent-context",
@@ -196,7 +196,7 @@
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
     "description": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). Created by Thom Heinrich.",
-    "stars": 2226,
+    "stars": 2253,
     "language": "Python",
     "topics": [
       "agent-to-agent",
@@ -212,7 +212,7 @@
     "name": "rustyardorg/rustyard",
     "url": "https://github.com/rustyardorg/rustyard",
     "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-    "stars": 2215,
+    "stars": 2242,
     "language": "Rust",
     "topics": [
       "ai-agents",
@@ -224,11 +224,27 @@
     "created": "2026-12-14T13:17:13Z"
   },
   {
+    "slug": "gh-colombo-77-trapman",
+    "name": "colombo-77/Trapman",
+    "url": "https://github.com/colombo-77/Trapman",
+    "description": "Endless honeypot maze for AI attack agents",
+    "stars": 2224,
+    "language": "JavaScript",
+    "topics": [
+      "ai-agents",
+      "ai-security",
+      "cyber-deception",
+      "cybersecurity",
+      "deception"
+    ],
+    "created": "2026-12-28T20:59:58Z"
+  },
+  {
     "slug": "gh-andrew-babo-gflow4ai",
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
     "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-    "stars": 2166,
+    "stars": 2172,
     "language": "TypeScript",
     "topics": [
       "ai-agents",
@@ -244,7 +260,7 @@
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
     "description": "Open Factory Spec is an open, declarative specification for building software factories.",
-    "stars": 2103,
+    "stars": 2142,
     "language": null,
     "topics": [
       "agentic-ai",
@@ -260,7 +276,7 @@
     "name": "yushu-ing/MacOverseas",
     "url": "https://github.com/yushu-ing/MacOverseas",
     "description": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
-    "stars": 2052,
+    "stars": 2055,
     "language": "Swift",
     "topics": [
       "appkit",
@@ -276,7 +292,7 @@
     "name": "superdesk-one/superdesk",
     "url": "https://github.com/superdesk-one/superdesk",
     "description": "Tokenized stocks next to the real share price, and 22 market radars for crypto and stocks. Runs in the browser, with an MCP server for AI agents.",
-    "stars": 2045,
+    "stars": 2044,
     "language": null,
     "topics": [
       "ai-agents",
@@ -292,7 +308,7 @@
     "name": "gogoymh/ontology-anything",
     "url": "https://github.com/gogoymh/ontology-anything",
     "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
-    "stars": 1993,
+    "stars": 2002,
     "language": "Rust",
     "topics": [
       "ai-agents",
@@ -308,7 +324,7 @@
     "name": "KrisWuli006/k-graph-saas",
     "url": "https://github.com/KrisWuli006/k-graph-saas",
     "description": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with source citations. Includes an MCP server.",
-    "stars": 1950,
+    "stars": 1949,
     "language": "Python",
     "topics": [
       "document-qa",
@@ -324,7 +340,7 @@
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
     "description": "Your blender workflows now faster",
-    "stars": 1873,
+    "stars": 1898,
     "language": "Rust",
     "topics": [
       "3d",
@@ -352,27 +368,11 @@
     "created": "2026-12-19T21:14:14Z"
   },
   {
-    "slug": "gh-colombo-77-trapman",
-    "name": "colombo-77/Trapman",
-    "url": "https://github.com/colombo-77/Trapman",
-    "description": "Endless honeypot maze for AI attack agents",
-    "stars": 1823,
-    "language": "JavaScript",
-    "topics": [
-      "ai-agents",
-      "ai-security",
-      "cyber-deception",
-      "cybersecurity",
-      "deception"
-    ],
-    "created": "2026-12-28T20:59:58Z"
-  },
-  {
     "slug": "gh-hridaya423-kelvin",
     "name": "hridaya423/kelvin",
     "url": "https://github.com/hridaya423/kelvin",
     "description": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.",
-    "stars": 1770,
+    "stars": 1802,
     "language": "Rust",
     "topics": [
       "ai-agents",
@@ -436,7 +436,7 @@
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
     "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
-    "stars": 1193,
+    "stars": 1195,
     "language": "Typst",
     "topics": [
       "ai",
@@ -452,7 +452,7 @@
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
     "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-    "stars": 1169,
+    "stars": 1173,
     "language": "Rust",
     "topics": [
       "anthropic-api",
@@ -468,7 +468,7 @@
     "name": "clipy-recorder/claude-watch-video",
     "url": "https://github.com/clipy-recorder/claude-watch-video",
     "description": "Let Claude watch YouTube videos: /watch a YouTube video, Loom link or MP4 in Claude Code, Codex or Cursor and get answers with timestamps. Open source, no account.",
-    "stars": 1156,
+    "stars": 1154,
     "language": "PowerShell",
     "topics": [
       "ai-agents",

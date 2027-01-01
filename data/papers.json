@@ -1,1 +1,350 @@
-[]
+[
+  {
+    "slug": "arxiv-2612-51184v1",
+    "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+    "url": "http://arxiv.org/abs/2612.51184v1",
+    "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effect",
+    "authors": [
+      "Samarth Raina",
+      "Vidhi Bhutani",
+      "Raj Milind Taware"
+    ],
+    "created": "2026-12-31T18:57:20Z"
+  },
+  {
+    "slug": "arxiv-2612-51164v1",
+    "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+    "url": "http://arxiv.org/abs/2612.51164v1",
+    "summary": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute derivatives, making them incompatible with current state-of-t",
+    "authors": [
+      "Dhruv V. Patel",
+      "Jonghyun Lee",
+      "Matthew W. Farthing"
+    ],
+    "created": "2026-12-31T18:53:58Z"
+  },
+  {
+    "slug": "arxiv-2612-51148v1",
+    "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+    "url": "http://arxiv.org/abs/2612.51148v1",
+    "summary": "Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. Here, we investigate the extent to which neural quantum state",
+    "authors": [
+      "Shouvik Sur",
+      "Sayan Mitra",
+      "Chandan Setty"
+    ],
+    "created": "2026-12-31T18:50:58Z"
+  },
+  {
+    "slug": "arxiv-2612-51130v1",
+    "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+    "url": "http://arxiv.org/abs/2612.51130v1",
+    "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapienc",
+    "authors": [
+      "Oliver Zahn"
+    ],
+    "created": "2026-12-31T18:45:25Z"
+  },
+  {
+    "slug": "arxiv-2612-51122v1",
+    "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+    "url": "http://arxiv.org/abs/2612.51122v1",
+    "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names th",
+    "authors": [
+      "Ciem Cornelissen",
+      "Sam Leroux",
+      "Pieter Simoens"
+    ],
+    "created": "2026-12-31T18:42:34Z"
+  },
+  {
+    "slug": "arxiv-2612-51117v1",
+    "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+    "url": "http://arxiv.org/abs/2612.51117v1",
+    "summary": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between",
+    "authors": [
+      "Zixiang Xu",
+      "Yuyang Peng",
+      "Chenxiao Yu"
+    ],
+    "created": "2026-12-31T18:41:19Z"
+  },
+  {
+    "slug": "arxiv-2612-51114v1",
+    "title": "Modeling Longitudinal Patient States with an EHR World Model",
+    "url": "http://arxiv.org/abs/2612.51114v1",
+    "summary": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measuremen",
+    "authors": [
+      "Zikun Wan",
+      "Pengcheng Qiu",
+      "Jiaen You"
+    ],
+    "created": "2026-12-31T18:39:54Z"
+  },
+  {
+    "slug": "arxiv-2612-51113v1",
+    "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+    "url": "http://arxiv.org/abs/2612.51113v1",
+    "summary": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thou",
+    "authors": [
+      "Ziyang Xu",
+      "Haitian Zhong",
+      "Hao Zhou"
+    ],
+    "created": "2026-12-31T18:39:34Z"
+  },
+  {
+    "slug": "arxiv-2612-51103v1",
+    "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+    "url": "http://arxiv.org/abs/2612.51103v1",
+    "summary": "A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowledge, to learn that a fact has changed, and to apply the chang",
+    "authors": [
+      "Oliver Zahn"
+    ],
+    "created": "2026-12-31T18:36:50Z"
+  },
+  {
+    "slug": "arxiv-2612-51096v1",
+    "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+    "url": "http://arxiv.org/abs/2612.51096v1",
+    "summary": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L&gt;1",
+    "authors": [
+      "Shivesh Rane"
+    ],
+    "created": "2026-12-31T18:32:32Z"
+  },
+  {
+    "slug": "arxiv-2612-51095v1",
+    "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
+    "url": "http://arxiv.org/abs/2612.51095v1",
+    "summary": "Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks. Humans continuously adjust their reach by observing their hands as they approach an object. In contrast, many RUAs rely on grasp",
+    "authors": [
+      "Qingxiang Zhu",
+      "Junjie Lu",
+      "Chuheng Zhang"
+    ],
+    "created": "2026-12-31T18:32:10Z"
+  },
+  {
+    "slug": "arxiv-2612-51092v1",
+    "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+    "url": "http://arxiv.org/abs/2612.51092v1",
+    "summary": "Agents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organization can violate the rules of another. We introduce the Scoped Error Repair Graph",
+    "authors": [
+      "Haozheng Du",
+      "Emily Lu",
+      "Hangfeng He"
+    ],
+    "created": "2026-12-31T18:31:18Z"
+  },
+  {
+    "slug": "arxiv-2612-51084v1",
+    "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+    "url": "http://arxiv.org/abs/2612.51084v1",
+    "summary": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We analyze how computation and memory traffic",
+    "authors": [
+      "Zhenyu Wang",
+      "Shahriar Nirjon"
+    ],
+    "created": "2026-12-31T18:28:11Z"
+  },
+  {
+    "slug": "arxiv-2612-51079v1",
+    "title": "When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas",
+    "url": "http://arxiv.org/abs/2612.51079v1",
+    "summary": "Phones and other battery-powered devices that share data without a dependable network must decide when to send as well as what. Delta-state CRDTs reduce what replicas exchange but leave the timing open. We compare four ways to choose it: immediate synchronization, a fixed period ",
+    "authors": [
+      "Y. Santhosh Ashish",
+      "Ireddi Rakshitha",
+      "Yashwanth Devavarapu"
+    ],
+    "created": "2026-12-31T18:25:58Z"
+  },
+  {
+    "slug": "arxiv-2612-51073v1",
+    "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+    "url": "http://arxiv.org/abs/2612.51073v1",
+    "summary": "AI agents are increasingly expected to act as persistent personal stewards rather than single-episode task solvers, yet existing benchmarks either test history-free single-session GUIs or abstract personal life into text and mock APIs. We introduce PersonalOSWorld, an executable ",
+    "authors": [
+      "Zheng Jiang",
+      "Fang Niu",
+      "Deyao Hong"
+    ],
+    "created": "2026-12-31T18:23:48Z"
+  },
+  {
+    "slug": "arxiv-2612-51072v1",
+    "title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
+    "url": "http://arxiv.org/abs/2612.51072v1",
+    "summary": "Long-term memory systems have moved well beyond single-step retrieval, yet the retriever remains virtually the only reusable component, leaving strong mechanisms across systems unable to work together. We propose RED, a framework partitioning memory access by consumed inputs and ",
+    "authors": [
+      "Achira Lin",
+      "Chao Zhang"
+    ],
+    "created": "2026-12-31T18:23:02Z"
+  },
+  {
+    "slug": "arxiv-2612-51061v1",
+    "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+    "url": "http://arxiv.org/abs/2612.51061v1",
+    "summary": "Humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. Video world models also improve with data, but store their knowledge in weights rather than verifiable symbolic laws. How can a physics",
+    "authors": [
+      "Lunjun Zhang",
+      "Jimmy Ba"
+    ],
+    "created": "2026-12-31T18:17:47Z"
+  },
+  {
+    "slug": "arxiv-2612-51060v1",
+    "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+    "url": "http://arxiv.org/abs/2612.51060v1",
+    "summary": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vul",
+    "authors": [
+      "Eyüpcan Çelik",
+      "Mehmet Kemal Güllü"
+    ],
+    "created": "2026-12-31T18:17:09Z"
+  },
+  {
+    "slug": "arxiv-2612-51058v1",
+    "title": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
+    "url": "http://arxiv.org/abs/2612.51058v1",
+    "summary": "AI evaluation shapes users', researchers', and policymakers' expectations of AI systems, yet the evaluation literature often overlooks evaluating AI systems' difficult-to-predict generalization. To address this, we introduce generalization surprise, a metric approximating how sur",
+    "authors": [
+      "Lexin Zhou",
+      "Michel Liao",
+      "Ruiyu Wang"
+    ],
+    "created": "2026-12-31T18:16:51Z"
+  },
+  {
+    "slug": "arxiv-2612-51048v1",
+    "title": "Circular Topological Transforms: Geometric Chirality with Completeness",
+    "url": "http://arxiv.org/abs/2612.51048v1",
+    "summary": "Geometric graphs such as point clouds, 3D shapes, and molecular conformations require representations that are both (1) \\emph{$\\operatorname{SE}(n)$-complete}, that representations agree if and only if they differ only by translations and rotations, and (2) \\emph{chirality-aware}",
+    "authors": [
+      "Jorge Luiz Franco",
+      "Mattie Ji",
+      "Indradyumna Roy"
+    ],
+    "created": "2026-12-31T18:12:25Z"
+  },
+  {
+    "slug": "arxiv-2612-51042v1",
+    "title": "Peacodec: Automatic Compressor Discovery with AI",
+    "url": "http://arxiv.org/abs/2612.51042v1",
+    "summary": "Scalable learning for AI and sensing poses new challenges for efficient storage and transfer that existing approaches fail to fully address. We present Peacodec, an open-source tool with which AI agents automatically discover compressors. Provided with representative data from a ",
+    "authors": [
+      "Dongyin Hu",
+      "Mingmin Zhao"
+    ],
+    "created": "2026-12-31T18:08:57Z"
+  },
+  {
+    "slug": "arxiv-2612-51038v1",
+    "title": "Performant and transportable risk models for coronary heart disease from EHR data",
+    "url": "http://arxiv.org/abs/2612.51038v1",
+    "summary": "Clinical guidelines recommend risk scores to guide preventive care for coronary heart disease (CHD). The current approach for building risk scores, which produced widely used ones such as Framingham, PCE, and the recent PREVENT, relies on experts to impose constraints on the set ",
+    "authors": [
+      "Aahlad Puli",
+      "Shreyas Bhave",
+      "Mark Goldstein"
+    ],
+    "created": "2026-12-31T18:08:00Z"
+  },
+  {
+    "slug": "arxiv-2612-51029v1",
+    "title": "ARISA: Adaptive Residual Image Sampling Architecture for UAV LiDAR Point Cloud Semantic Segmentation Using Multimodality",
+    "url": "http://arxiv.org/abs/2612.51029v1",
+    "summary": "UAV LiDAR and its co-registered RGB imagery provide geometric structure and complementary appearance cues, respectively. Point-level fusion usually samples the image at one calibrated projection in metric space, but the fusion can misregister a point with an adjacent surface near",
+    "authors": [
+      "Saqib Alam Ansari",
+      "Jaya Sreevalsan-Nair",
+      "Atef Abdrabou"
+    ],
+    "created": "2026-12-31T18:06:40Z"
+  },
+  {
+    "slug": "arxiv-2612-51015v1",
+    "title": "Behavioral Model Disagreement for Black-Box Test Input Prioritization of Deep Neural Networks",
+    "url": "http://arxiv.org/abs/2612.51015v1",
+    "summary": "Testing deep neural networks (DNNs) with label-only access presents a fundamental challenge: the available supervision comes from the potentially faulty model itself. Existing test input prioritization techniques predominantly rely on model internals or softmax probabilities, lim",
+    "authors": [
+      "Tiancheng Ma",
+      "Sheikh Md. Mushfiqur Rahman",
+      "Nasir U. Eisty"
+    ],
+    "created": "2026-12-31T17:59:51Z"
+  },
+  {
+    "slug": "arxiv-2612-51008v1",
+    "title": "When Does Merging by Language Help? Translated Copies in Multilingual Retrieval Evaluation",
+    "url": "http://arxiv.org/abs/2612.51008v1",
+    "summary": "Dense multilingual retrievers often prefer documents in the language of the query, and corrections for this bias are often tested on translated collections, where every language holds a copy of the answer. We ask how much a result on such data depends on the copies. Our probe is ",
+    "authors": [
+      "Ahsanul Karim Raiyan",
+      "Oishee Debnath",
+      "Raiyan Ahmed"
+    ],
+    "created": "2026-12-31T17:55:43Z"
+  },
+  {
+    "slug": "arxiv-2612-51005v1",
+    "title": "DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks",
+    "url": "http://arxiv.org/abs/2612.51005v1",
+    "summary": "Digital pathology has the potential to transform clinical practice by enabling quantitative, reproducible characterization of tissue architecture from hematoxylin and eosin (H&amp;E) stained whole-slide images (WSIs). However, progress in semantic segmentation -- a key step for m",
+    "authors": [
+      "Xin Xing",
+      "William Gasper",
+      "Zhikai Chi"
+    ],
+    "created": "2026-12-31T17:54:14Z"
+  },
+  {
+    "slug": "arxiv-2612-51004v1",
+    "title": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
+    "url": "http://arxiv.org/abs/2612.51004v1",
+    "summary": "Language agents use world models to anticipate the consequences of actions, plan, and learn policies. It remains unclear how reliably predictive fidelity guides model selection. We classify 126 studies by world model construction, utilization, and application domain. We examine p",
+    "authors": [
+      "Tusher Bhomik",
+      "Soumik Bhattacharjee"
+    ],
+    "created": "2026-12-31T17:53:49Z"
+  },
+  {
+    "slug": "arxiv-2612-51000v1",
+    "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+    "url": "http://arxiv.org/abs/2612.51000v1",
+    "summary": "Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergraphs and from text to all modalities, yet hypergrap",
+    "authors": [
+      "Haoran Luo",
+      "Yifan Zhu",
+      "Mohan Zhu"
+    ],
+    "created": "2026-12-31T17:52:14Z"
+  },
+  {
+    "slug": "arxiv-2612-50992v1",
+    "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+    "url": "http://arxiv.org/abs/2612.50992v1",
+    "summary": "Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods improve what such agents look at with active perception and reinforcement learning (",
+    "authors": [
+      "Haoran Luo",
+      "Shangyang Wu",
+      "Ziyue Zhu"
+    ],
+    "created": "2026-12-31T17:49:27Z"
+  },
+  {
+    "slug": "arxiv-2612-50987v1",
+    "title": "From Pixels to Features: Rethinking Visual Compression for Multimodal Embeddings",
+    "url": "http://arxiv.org/abs/2612.50987v1",
+    "summary": "Multimodal embedding models encode images, text, and documents into a shared space, but long visual sequences impose substantial encoding costs. Pruning methods that require attention maps, class tokens, or a paired retrieval query restrict compression to particular architectures",
+    "authors": [
+      "Hongli Wen",
+      "Zhinan Xie",
+      "Xing Lan"
+    ],
+    "created": "2026-12-31T17:46:29Z"
+  }
+]

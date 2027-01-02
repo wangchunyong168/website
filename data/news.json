@@ -4,26 +4,17 @@
     "title": "How LLMs work, an intuitive and visual guide",
     "url": "https://www.jonathanlhuang.com/llms/",
     "discussion": "https://news.ycombinator.com/item?id=51120884",
-    "points": 1153,
-    "comments": 248,
+    "points": 1156,
+    "comments": 250,
     "created": "2026-12-30T16:38:29Z"
-  },
-  {
-    "slug": "hn-51063238",
-    "title": "Ask HN: What is with the whole stop reading code posts?",
-    "url": "https://news.ycombinator.com/item?id=51063238",
-    "discussion": "https://news.ycombinator.com/item?id=51063238",
-    "points": 362,
-    "comments": 335,
-    "created": "2026-12-26T16:42:17Z"
   },
   {
     "slug": "hn-51154827",
     "title": "2026 in LLMs: The year of tools in a loop",
     "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
     "discussion": "https://news.ycombinator.com/item?id=51154827",
-    "points": 318,
-    "comments": 159,
+    "points": 428,
+    "comments": 226,
     "created": "2027-01-02T01:14:47Z"
   },
   {
@@ -40,7 +31,7 @@
     "title": "I just stole $960 from the lemmy.1095.me spambots",
     "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
     "discussion": "https://news.ycombinator.com/item?id=51131263",
-    "points": 214,
+    "points": 215,
     "comments": 32,
     "created": "2026-12-31T11:11:00Z"
   },
@@ -58,7 +49,7 @@
     "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
     "url": "https://news.ycombinator.com/item?id=51140488",
     "discussion": "https://news.ycombinator.com/item?id=51140488",
-    "points": 157,
+    "points": 159,
     "comments": 145,
     "created": "2026-12-31T23:58:38Z"
   },
@@ -67,8 +58,8 @@
     "title": "Show HN: Big Wide – A social network built on RSS",
     "url": "https://bigwide.net/",
     "discussion": "https://news.ycombinator.com/item?id=51135410",
-    "points": 144,
-    "comments": 47,
+    "points": 152,
+    "comments": 55,
     "created": "2026-12-31T16:57:51Z"
   },
   {
@@ -94,7 +85,7 @@
     "title": "Ask HN: Why Build a Software Factory?",
     "url": "https://news.ycombinator.com/item?id=51103021",
     "discussion": "https://news.ycombinator.com/item?id=51103021",
-    "points": 103,
+    "points": 104,
     "comments": 124,
     "created": "2026-12-29T13:01:28Z"
   },
@@ -103,7 +94,7 @@
     "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
     "url": "https://news.ycombinator.com/item?id=51104172",
     "discussion": "https://news.ycombinator.com/item?id=51104172",
-    "points": 94,
+    "points": 95,
     "comments": 81,
     "created": "2026-12-29T14:28:09Z"
   },
@@ -113,7 +104,7 @@
     "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
     "discussion": "https://news.ycombinator.com/item?id=51135083",
     "points": 78,
-    "comments": 89,
+    "comments": 90,
     "created": "2026-12-31T16:34:00Z"
   },
   {

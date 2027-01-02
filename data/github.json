@@ -4,7 +4,7 @@
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-    "stars": 49078,
+    "stars": 49348,
     "language": "Python",
     "topics": [
       "ai-agent",
@@ -16,27 +16,11 @@
     "created": "2026-12-15T00:03:35Z"
   },
   {
-    "slug": "gh-hkuds-game-anything",
-    "name": "HKUDS/Game-Anything",
-    "url": "https://github.com/HKUDS/Game-Anything",
-    "description": "Game-Anything: Play Games. Learn Anything",
-    "stars": 10339,
-    "language": "JavaScript",
-    "topics": [
-      "agentic-ai",
-      "ai-agents",
-      "browser-games",
-      "edtech",
-      "game-based-learning"
-    ],
-    "created": "2026-12-06T05:12:35Z"
-  },
-  {
     "slug": "gh-51bodila-all-uncensored-ai",
     "name": "51bodila/all-uncensored-ai",
     "url": "https://github.com/51bodila/all-uncensored-ai",
     "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-    "stars": 10301,
+    "stars": 10383,
     "language": "Python",
     "topics": [
       "abliterated",
@@ -48,11 +32,27 @@
     "created": "2026-12-10T16:25:28Z"
   },
   {
+    "slug": "gh-hkuds-game-anything",
+    "name": "HKUDS/Game-Anything",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "description": "Game-Anything: Play Games. Learn Anything",
+    "stars": 10369,
+    "language": "JavaScript",
+    "topics": [
+      "agentic-ai",
+      "ai-agents",
+      "browser-games",
+      "edtech",
+      "game-based-learning"
+    ],
+    "created": "2026-12-06T05:12:35Z"
+  },
+  {
     "slug": "gh-future-agi-omega",
     "name": "future-agi/omega",
     "url": "https://github.com/future-agi/omega",
     "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-    "stars": 8784,
+    "stars": 8916,
     "language": "TypeScript",
     "topics": [
       "agent-framework",
@@ -68,7 +68,7 @@
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
     "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
-    "stars": 5904,
+    "stars": 6088,
     "language": "Python",
     "topics": [
       "3d",
@@ -84,7 +84,7 @@
     "name": "DeadInternetStudios/wet-pixels",
     "url": "https://github.com/DeadInternetStudios/wet-pixels",
     "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
-    "stars": 5763,
+    "stars": 6073,
     "language": "Python",
     "topics": [
       "2d-graphics",
@@ -100,7 +100,7 @@
     "name": "NVlabs/nanolize",
     "url": "https://github.com/NVlabs/nanolize",
     "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
-    "stars": 5014,
+    "stars": 5083,
     "language": "Python",
     "topics": [
       "ai-agents",
@@ -116,7 +116,7 @@
     "name": "stencil-hq/tern",
     "url": "https://github.com/stencil-hq/tern",
     "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
-    "stars": 3720,
+    "stars": 3734,
     "language": "Rust",
     "topics": [
       "ai-agents",
@@ -128,11 +128,27 @@
     "created": "2026-12-08T23:15:03Z"
   },
   {
+    "slug": "gh-colombo-77-trapman",
+    "name": "colombo-77/Trapman",
+    "url": "https://github.com/colombo-77/Trapman",
+    "description": "Endless honeypot maze for AI attack agents",
+    "stars": 3390,
+    "language": "JavaScript",
+    "topics": [
+      "ai-agents",
+      "ai-security",
+      "cyber-deception",
+      "cybersecurity",
+      "deception"
+    ],
+    "created": "2026-12-28T20:59:58Z"
+  },
+  {
     "slug": "gh-erkamyaman-sleepytoken",
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
     "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-    "stars": 3085,
+    "stars": 3095,
     "language": "Rust",
     "topics": [
       "ai",
@@ -148,7 +164,7 @@
     "name": "nexu-io/opentv",
     "url": "https://github.com/nexu-io/opentv",
     "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
-    "stars": 3040,
+    "stars": 3058,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -160,27 +176,11 @@
     "created": "2026-12-14T16:35:31Z"
   },
   {
-    "slug": "gh-colombo-77-trapman",
-    "name": "colombo-77/Trapman",
-    "url": "https://github.com/colombo-77/Trapman",
-    "description": "Endless honeypot maze for AI attack agents",
-    "stars": 2974,
-    "language": "JavaScript",
-    "topics": [
-      "ai-agents",
-      "ai-security",
-      "cyber-deception",
-      "cybersecurity",
-      "deception"
-    ],
-    "created": "2026-12-28T20:59:58Z"
-  },
-  {
     "slug": "gh-pingdotgg-t3os",
     "name": "pingdotgg/t3os",
     "url": "https://github.com/pingdotgg/t3os",
     "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
-    "stars": 2422,
+    "stars": 2463,
     "language": "Python",
     "topics": [
       "ai-agents",
@@ -196,7 +196,7 @@
     "name": "mirabase/mirabase",
     "url": "https://github.com/mirabase/mirabase",
     "description": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
-    "stars": 2342,
+    "stars": 2362,
     "language": "TypeScript",
     "topics": [
       "agent-context",
@@ -212,7 +212,7 @@
     "name": "rustyardorg/rustyard",
     "url": "https://github.com/rustyardorg/rustyard",
     "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-    "stars": 2288,
+    "stars": 2316,
     "language": "Rust",
     "topics": [
       "ai-agents",
@@ -228,7 +228,7 @@
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
     "description": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). Created by Thom Heinrich.",
-    "stars": 2286,
+    "stars": 2308,
     "language": "Python",
     "topics": [
       "agent-to-agent",
@@ -244,7 +244,7 @@
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
     "description": "Open Factory Spec is an open, declarative specification for building software factories.",
-    "stars": 2198,
+    "stars": 2212,
     "language": null,
     "topics": [
       "agentic-ai",
@@ -260,7 +260,7 @@
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
     "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-    "stars": 2184,
+    "stars": 2189,
     "language": "TypeScript",
     "topics": [
       "ai-agents",
@@ -276,7 +276,7 @@
     "name": "yushu-ing/MacOverseas",
     "url": "https://github.com/yushu-ing/MacOverseas",
     "description": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
-    "stars": 2059,
+    "stars": 2061,
     "language": "Swift",
     "topics": [
       "appkit",
@@ -292,7 +292,7 @@
     "name": "superdesk-one/superdesk",
     "url": "https://github.com/superdesk-one/superdesk",
     "description": "Tokenized stocks next to the real share price, and 22 market radars for crypto and stocks. Runs in the browser, with an MCP server for AI agents.",
-    "stars": 2045,
+    "stars": 2044,
     "language": null,
     "topics": [
       "ai-agents",
@@ -308,7 +308,7 @@
     "name": "gogoymh/ontology-anything",
     "url": "https://github.com/gogoymh/ontology-anything",
     "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
-    "stars": 2005,
+    "stars": 2009,
     "language": "Rust",
     "topics": [
       "ai-agents",
@@ -324,7 +324,7 @@
     "name": "KrisWuli006/k-graph-saas",
     "url": "https://github.com/KrisWuli006/k-graph-saas",
     "description": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with source citations. Includes an MCP server.",
-    "stars": 1952,
+    "stars": 1953,
     "language": "Python",
     "topics": [
       "document-qa",
@@ -336,27 +336,11 @@
     "created": "2026-12-10T00:58:14Z"
   },
   {
-    "slug": "gh-sudhendra-pretrain-index",
-    "name": "Sudhendra/pretrain-index",
-    "url": "https://github.com/Sudhendra/pretrain-index",
-    "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-    "stars": 1848,
-    "language": "TypeScript",
-    "topics": [
-      "ai-agents",
-      "cloudflare-pages",
-      "foundation-models",
-      "knowledge-base",
-      "llm"
-    ],
-    "created": "2026-12-19T21:14:14Z"
-  },
-  {
     "slug": "gh-nassim-arifette-mobile-runner",
     "name": "nassim-arifette/mobile-runner",
     "url": "https://github.com/nassim-arifette/mobile-runner",
     "description": "Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.",
-    "stars": 1781,
+    "stars": 1905,
     "language": "Rust",
     "topics": [
       "adb",
@@ -366,6 +350,22 @@
       "cross-platform"
     ],
     "created": "2026-12-18T07:58:33Z"
+  },
+  {
+    "slug": "gh-sudhendra-pretrain-index",
+    "name": "Sudhendra/pretrain-index",
+    "url": "https://github.com/Sudhendra/pretrain-index",
+    "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+    "stars": 1849,
+    "language": "TypeScript",
+    "topics": [
+      "ai-agents",
+      "cloudflare-pages",
+      "foundation-models",
+      "knowledge-base",
+      "llm"
+    ],
+    "created": "2026-12-19T21:14:14Z"
   },
   {
     "slug": "gh-o2eg-prompt-and-agent-engineering",
@@ -388,7 +388,7 @@
     "name": "xzx34/PaperDraw",
     "url": "https://github.com/xzx34/PaperDraw",
     "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
-    "stars": 1370,
+    "stars": 1377,
     "language": "Python",
     "topics": [
       "academic-writing",
@@ -420,7 +420,7 @@
     "name": "Joker-x-dev/DeftHand",
     "url": "https://github.com/Joker-x-dev/DeftHand",
     "description": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.",
-    "stars": 1233,
+    "stars": 1235,
     "language": "Kotlin",
     "topics": [
       "ai-agent",
@@ -436,7 +436,7 @@
     "name": "clipy-recorder/video-to-markdown",
     "url": "https://github.com/clipy-recorder/video-to-markdown",
     "description": "Convert video to Markdown for AI agents: YouTube to Markdown, Loom or MP4, with a timestamped transcript, key moments and screenshots. Open source, no account.",
-    "stars": 1215,
+    "stars": 1216,
     "language": "Shell",
     "topics": [
       "ai-agents",
@@ -468,7 +468,7 @@
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
     "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-    "stars": 1179,
+    "stars": 1185,
     "language": "Rust",
     "topics": [
       "anthropic-api",

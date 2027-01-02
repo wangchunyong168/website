@@ -4,7 +4,7 @@
     "title": "How LLMs work, an intuitive and visual guide",
     "url": "https://www.jonathanlhuang.com/llms/",
     "discussion": "https://news.ycombinator.com/item?id=51120884",
-    "points": 1149,
+    "points": 1153,
     "comments": 248,
     "created": "2026-12-30T16:38:29Z"
   },
@@ -18,6 +18,15 @@
     "created": "2026-12-26T16:42:17Z"
   },
   {
+    "slug": "hn-51154827",
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "discussion": "https://news.ycombinator.com/item?id=51154827",
+    "points": 318,
+    "comments": 159,
+    "created": "2027-01-02T01:14:47Z"
+  },
+  {
     "slug": "hn-51092820",
     "title": "Tell HN: I am still not convinced",
     "url": "https://news.ycombinator.com/item?id=51092820",
@@ -25,15 +34,6 @@
     "points": 310,
     "comments": 273,
     "created": "2026-12-28T19:28:44Z"
-  },
-  {
-    "slug": "hn-51058031",
-    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-    "discussion": "https://news.ycombinator.com/item?id=51058031",
-    "points": 221,
-    "comments": 235,
-    "created": "2026-12-26T06:21:09Z"
   },
   {
     "slug": "hn-51131263",
@@ -49,7 +49,7 @@
     "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
     "url": "https://github.com/colombo-77/trapman",
     "discussion": "https://news.ycombinator.com/item?id=51102137",
-    "points": 205,
+    "points": 207,
     "comments": 63,
     "created": "2026-12-29T11:30:35Z"
   },
@@ -58,8 +58,8 @@
     "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
     "url": "https://news.ycombinator.com/item?id=51140488",
     "discussion": "https://news.ycombinator.com/item?id=51140488",
-    "points": 156,
-    "comments": 144,
+    "points": 157,
+    "comments": 145,
     "created": "2026-12-31T23:58:38Z"
   },
   {
@@ -67,18 +67,9 @@
     "title": "Show HN: Big Wide – A social network built on RSS",
     "url": "https://bigwide.net/",
     "discussion": "https://news.ycombinator.com/item?id=51135410",
-    "points": 128,
-    "comments": 39,
+    "points": 144,
+    "comments": 47,
     "created": "2026-12-31T16:57:51Z"
-  },
-  {
-    "slug": "hn-51154827",
-    "title": "2026 in LLMs: The year of tools in a loop",
-    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-    "discussion": "https://news.ycombinator.com/item?id=51154827",
-    "points": 114,
-    "comments": 46,
-    "created": "2027-01-02T01:14:47Z"
   },
   {
     "slug": "hn-51092087",
@@ -103,7 +94,7 @@
     "title": "Ask HN: Why Build a Software Factory?",
     "url": "https://news.ycombinator.com/item?id=51103021",
     "discussion": "https://news.ycombinator.com/item?id=51103021",
-    "points": 102,
+    "points": 103,
     "comments": 124,
     "created": "2026-12-29T13:01:28Z"
   },
@@ -112,7 +103,7 @@
     "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
     "url": "https://news.ycombinator.com/item?id=51104172",
     "discussion": "https://news.ycombinator.com/item?id=51104172",
-    "points": 93,
+    "points": 94,
     "comments": 81,
     "created": "2026-12-29T14:28:09Z"
   },
@@ -121,8 +112,8 @@
     "title": "Microsoft's AI Chief: 15 predictions for 2027",
     "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
     "discussion": "https://news.ycombinator.com/item?id=51135083",
-    "points": 77,
-    "comments": 88,
+    "points": 78,
+    "comments": 89,
     "created": "2026-12-31T16:34:00Z"
   },
   {
